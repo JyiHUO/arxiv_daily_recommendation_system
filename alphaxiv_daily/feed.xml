@@ -6,7 +6,112 @@
     <description>每6小时更新，推荐 alphaxiv 上最近30天 cs.IR 热门论文</description>
     <language>zh-CN</language>
     <atom:link href="https://github.com/JyiHUO/arxiv_daily_recommendation_system/raw/main/alphaxiv_daily/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 04 Dec 2026 12:33:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:12:18 GMT</lastBuildDate>
+  <item>
+    <title>Beyond Query Resampling: Reference-Pool Intervals for System Differences under LLM Relevance Judgments</title>
+    <link>https://arxiv.org/abs/2612.07802</link>
+    <guid isPermaLink="false">2612.07802</guid>
+    <pubDate>Fri, 04 Dec 2026 16:52:51 GMT</pubDate>
+    <description>Retrieval evaluations compare systems with one or a few LLM relevance judges, yet intervals that resample only queries hold the judges fixed and measure within-panel precision alone. We construct a reference-pool interval that resamples queries and draws its judge layer from a reference pool that can be kept apart from the test panel. Its target is the system difference under a stated judge pool, here the 33 LLMJudge runs (seven teams) of TREC DL 2023. In pre-specified tests within this pool, wi...</description>
+  </item>
+  <item>
+    <title>Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking</title>
+    <link>https://arxiv.org/abs/2612.06892</link>
+    <guid isPermaLink="false">2612.06892</guid>
+    <pubDate>Fri, 04 Dec 2026 05:29:51 GMT</pubDate>
+    <description>Retrieval-augmented generation (RAG) has become the standard recipe for knowledge-intensive question answering, and its hardest setting is multi-hop QA, where evidence must be chained across passages. However, the reranker that selects which retrieved passages reach the reader often fails in this setting: standard cross-encoders and listwise LLM rerankers are unstable or even harmful on multi-hop queries. We trace this failure to the query-invisible bridge: a later-hop gold passage is relevant t...</description>
+  </item>
+  <item>
+    <title>Persona-Conditioned Memory Construction for Long-Term Role-Playing Agents</title>
+    <link>https://arxiv.org/abs/2612.06745</link>
+    <guid isPermaLink="false">2612.06745</guid>
+    <pubDate>Fri, 04 Dec 2026 02:51:04 GMT</pubDate>
+    <description>Persistent role-playing requires more than retrieving past events: an agent must remember how those events relate to its assigned character. Existing memory systems commonly preserve neutral facts, leaving such interpretation to response generation. We study persona-conditioned memory construction through RoleMemo, a dataset with separate training and evaluation splits for reasoning over dispersed evidence in long conversations. Its four reasoning tasks evaluate factual retrieval and the interpr...</description>
+  </item>
+  <item>
+    <title>BAD: Backtracking Autoregressive Decoding in Generative Recommendation</title>
+    <link>https://arxiv.org/abs/2612.07775</link>
+    <guid isPermaLink="false">2612.07775</guid>
+    <pubDate>Fri, 04 Dec 2026 16:40:27 GMT</pubDate>
+    <description>Generative recommendation (GR) represents each item as a sequence of discrete tokens and autoregressively generates the target item token by token. However, because standard autoregressive decoding is strictly forward-only, once an incorrect token is selected, the generation is irreversibly trapped in an erroneous branch, rendering the target item permanently unreachable. Notably, our empirical analysis reveals that over 80\% of samples already go astray at the first token. While equipping decod...</description>
+  </item>
+  <item>
+    <title>ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks</title>
+    <link>https://arxiv.org/abs/2612.07150</link>
+    <guid isPermaLink="false">2612.07150</guid>
+    <pubDate>Fri, 04 Dec 2026 09:36:21 GMT</pubDate>
+    <description>Visual Document Retrieval (VDR) builds retrieval systems by encoding page image into embedding with vision-language models. Existing methods face a fundamental trade-off. Token-level multi-vector models enable fine-grained evidence matching through late interaction, but require substantial storage and incur high retrieval latency. Page-level single-vector models are more efficient, but compress the entire page into a single global representation, causing local evidence to be overlooked. To addre...</description>
+  </item>
+  <item>
+    <title>EmojiCorpusAnalyzer (ECA): An Index and Retrieval Workbench for Emoji in Chinese Social-Media Corpora</title>
+    <link>https://arxiv.org/abs/2612.07075</link>
+    <guid isPermaLink="false">2612.07075</guid>
+    <pubDate>Fri, 04 Dec 2026 08:38:43 GMT</pubDate>
+    <description>EmojiCorpusAnalyzer (ECA) is a local workbench for indexing and retrieving Unicode and platform-native emoji in Chinese social-media corpora. ECA indexes each detected form by its exact surface string, class, and code-point span in the display text. The walkthrough uses two cleaned and masked demonstration corpora of 5,000 Weibo posts and 5,000 RedNote notes. The texts are paired on their counts of formal emoji, which include recognized Unicode sequences and profile-declared platform-native labe...</description>
+  </item>
+  <item>
+    <title>Chopper: A Merchant-Level Payment Transformer for Credit Card Fraud Detection</title>
+    <link>https://arxiv.org/abs/2612.06476</link>
+    <guid isPermaLink="false">2612.06476</guid>
+    <pubDate>Thu, 03 Dec 2026 19:51:29 GMT</pubDate>
+    <description>Every card payment processed by a payment service provider must be screened for fraud before it is authorized. Many fraud patterns, such as card-testing bursts and identities reused across unrelated cardholders, only emerge from the stream of payments received by a merchant, and are difficult to capture with per-payment engineered features. In this paper, we present Chopper, a transformer-based model that is pre-trained on merchant-level payment sequences and fine-tuned for credit card fraud det...</description>
+  </item>
+  <item>
+    <title>LLM-Enhanced Multi-Hypergraph Diffusion Network for API Recommendation</title>
+    <link>https://arxiv.org/abs/2612.07840</link>
+    <guid isPermaLink="false">2612.07840</guid>
+    <pubDate>Fri, 04 Dec 2026 17:22:29 GMT</pubDate>
+    <description>Web API recommendation aims to identify APIs that satisfy mashup requirements, thereby improving service discovery and composition efficiency. However, achieving accurate API recommendation still faces three main limitations: a semantic gap exists between the outputs of LLMs and the inputs of recommenders; substitutable and complementary relationships are generally not jointly modeled; and repeated message passing may accumulate noisy information (e.g., from description errors and inconsistent t...</description>
+  </item>
+  <item>
+    <title>Vision-Language Identity Reranking for Text-to-Image Person Retrieval</title>
+    <link>https://arxiv.org/abs/2612.07762</link>
+    <guid isPermaLink="false">2612.07762</guid>
+    <pubDate>Fri, 04 Dec 2026 16:30:28 GMT</pubDate>
+    <description>Text-to-image person retrieval (TIPR) searches a gallery for every image of a person described in natural language. A description is written from a single image, so other views of the person may hide some described attributes. Most rerankers, including recent ones built on vision-language models (VLMs), score each candidate independently and can rank such views below look-alikes. Even for a fine-tuned VLM reranker, an oracle that gives every view of the described person its best-matching view&apos;s ...</description>
+  </item>
+  <item>
+    <title>Familiarity-Aware Score Adjustment for Recommendation: An Empirical Study Across Five Tasks</title>
+    <link>https://arxiv.org/abs/2612.07549</link>
+    <guid isPermaLink="false">2612.07549</guid>
+    <pubDate>Fri, 04 Dec 2026 14:29:23 GMT</pubDate>
+    <description>Sequential recommenders already learn from interaction histories. We study how much their rankings improve when candidates familiar to a user and candidates new to that user receive an explicit score adjustment, and when each group benefits from its own scorer. We compare the same baseline architecture with and without one validation-selected adjustment on KuaiLive, Twitch, Yambda, VTuber, and KuaiRec. Each KuaiRec scoring rule also selects its training epoch. Across the five tasks, mean relativ...</description>
+  </item>
+  <item>
+    <title>EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG</title>
+    <link>https://arxiv.org/abs/2612.07423</link>
+    <guid isPermaLink="false">2612.07423</guid>
+    <pubDate>Fri, 04 Dec 2026 13:00:06 GMT</pubDate>
+    <description>Retrieval-augmented generation is moving onto phones and other edge devices, where the retrieval layer must fit in a small binary, run without a server, and perform well on mobile processors. We present EdgeVDB, an open-source embedded vector database written in C++17 with a single C interface used by Kotlin, Swift and Python bindings. Around an HNSW index it packages lexical (BM25) and structural ranking signals, a rule-based entity graph, an object and relation store, and device-to-device repl...</description>
+  </item>
+  <item>
+    <title>Ranking Beyond Retrieval: Bounded Personalization, LLM Reranking and Exact-Name Resolution for Enterprise MCP Tool Discovery</title>
+    <link>https://arxiv.org/abs/2612.06553</link>
+    <guid isPermaLink="false">2612.06553</guid>
+    <pubDate>Thu, 03 Dec 2026 21:31:48 GMT</pubDate>
+    <description>Enterprise gateways for the Model Context Protocol (MCP) expose thousands of tools behind one endpoint, so LLM agents must find tools by search. Our earlier work, SCOUT, showed that hybrid sparse and dense retrieval cuts tool-schema tokens by about 99%, but the right tool is often in the candidate list without being first. This paper describes what we added after retrieval in a production gateway fronting 255 MCP servers (205 active, 3,021 tools), evaluated on a 50-query benchmark over a 2,264-t...</description>
+  </item>
+  <item>
+    <title>Interpretable Exercise Recommendation through Stochastic Control</title>
+    <link>https://arxiv.org/abs/2612.07250</link>
+    <guid isPermaLink="false">2612.07250</guid>
+    <pubDate>Fri, 04 Dec 2026 10:36:19 GMT</pubDate>
+    <description>We study the problem of personalized exercise recommendation to students in an online learning platform. We propose a framework based on partially observed Markov decision processes and item response theory to develop an interpretable model which achieves competitive performance on knowledge tracing benchmarks. A recommender based on a Monte Carlo tree search algorithm is presented. We also demonstrate that our model can be used to identify problematic questions within the question set, providin...</description>
+  </item>
+  <item>
+    <title>Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples</title>
+    <link>https://arxiv.org/abs/2612.06456</link>
+    <guid isPermaLink="false">2612.06456</guid>
+    <pubDate>Thu, 03 Dec 2026 19:25:27 GMT</pubDate>
+    <description>In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retrieved evidence is combined inside the model&apos;s generation, so each fact&apos;s influence on the verdict is not represented, and a verdict is returned even when the evidence is weak or conflicting. We study whether structuring that evidence as a knowledge graph (KG) of atomic facts and explicitly modeling each fact&apos;s contribution can improve the factual consistency of large langu...</description>
+  </item>
+  <item>
+    <title>E4EL: CRF-Based Efficient Zero-Shot End-to-End Framework for E-Commerce Entity Linking</title>
+    <link>https://arxiv.org/abs/2612.06652</link>
+    <guid isPermaLink="false">2612.06652</guid>
+    <pubDate>Fri, 04 Dec 2026 00:09:10 GMT</pubDate>
+    <description>Entity linking is a critical component of query understanding in e-commerce search. For a given user query, entity linking approaches ground mentions to catalog or Knowledge Graph entities, which are used in downstream systems for retrieval, recommendation, and relevance ranking. Prior approaches typically follow two paradigms in general. First, two-stage systems, which employ a bi-encoder to retrieve candidate entities followed by a cross-encoder for disambiguation. While these systems can perf...</description>
+  </item>
   <item>
     <title>Good Papers: Telling Which Research Papers Are Worth Reading</title>
     <link>https://arxiv.org/abs/2612.04552</link>
@@ -47,7 +152,7 @@
     <link>https://arxiv.org/abs/2612.05834</link>
     <guid isPermaLink="false">2612.05834</guid>
     <pubDate>Thu, 03 Dec 2026 14:45:56 GMT</pubDate>
-    <description>Large language models (LLMs) are increasingly used to generate synthetic user profiles that become training edges for recommender systems, yet the preference claims in these profiles are rarely checked against the user&apos;s own behaviour. We propose HAFAR (Hallucination-Aware Filtering and Augmentation Refinement), a pre-training filter that audits each LLM-generated claim against the user&apos;s own interaction history before any synthetic edge enters the training graph. HAFAR combines a four-category ...</description>
+    <description>Large language models (LLMs) are increasingly used to generate synthetic user profiles that become training edges for recommender systems, yet the preference claims in these profiles are rarely checked against the user&amp;apos;s own behaviour. We propose HAFAR (Hallucination-Aware Filtering and Augmentation Refinement), a pre-training filter that audits each LLM-generated claim against the user&amp;apos;s own interaction history before any synthetic edge enters the training graph. HAFAR combines a four-category ...</description>
   </item>
   <item>
     <title>Directed Upstream Learning: Steering Auxiliary Models for Frozen Recommenders</title>
@@ -75,14 +180,14 @@
     <link>https://arxiv.org/abs/2612.05414</link>
     <guid isPermaLink="false">2612.05414</guid>
     <pubDate>Thu, 03 Dec 2026 10:18:10 GMT</pubDate>
-    <description>Multi-hop retrieval-augmented generation confronts a sharp cost-accuracy dilemma: flat retrieval misses cross-document bridges, OpenIE Graph-RAG invokes tens of thousands of indexing LLM calls, parent-boosted containment trees monopolize single documents, and standard cross-encoders demote unstated second-hop passages. We present Ontology-RAG, a generic retrieval architecture built purely on Entitir&apos;s executable OntologyWorld and receiver-typed Outline VirtualSet algebra. With zero offline LLM c...</description>
+    <description>Multi-hop retrieval-augmented generation confronts a sharp cost-accuracy dilemma: flat retrieval misses cross-document bridges, OpenIE Graph-RAG invokes tens of thousands of indexing LLM calls, parent-boosted containment trees monopolize single documents, and standard cross-encoders demote unstated second-hop passages. We present Ontology-RAG, a generic retrieval architecture built purely on Entitir&amp;apos;s executable OntologyWorld and receiver-typed Outline VirtualSet algebra. With zero offline LLM c...</description>
   </item>
   <item>
     <title>How soon AI crawlers fetch new pages: a paired comparison with Googlebot</title>
     <link>https://arxiv.org/abs/2612.05157</link>
     <guid isPermaLink="false">2612.05157</guid>
     <pubDate>Thu, 03 Dec 2026 07:33:55 GMT</pubDate>
-    <description>A new page on a website, such as a product or an article, can enter an AI system&apos;s own index or training corpus only after the system&apos;s crawler has fetched it. How AI crawlers find and choose pages is undocumented, and the only published measurement of how soon they fetch new pages covers a single website. In this work, we measure whether and when eight AI crawlers and two search crawlers fetch a site&apos;s new pages, using a Kaplan-Meier analysis of the time to first fetch, paired with smartphone G...</description>
+    <description>A new page on a website, such as a product or an article, can enter an AI system&amp;apos;s own index or training corpus only after the system&amp;apos;s crawler has fetched it. How AI crawlers find and choose pages is undocumented, and the only published measurement of how soon they fetch new pages covers a single website. In this work, we measure whether and when eight AI crawlers and two search crawlers fetch a site&amp;apos;s new pages, using a Kaplan-Meier analysis of the time to first fetch, paired with smartphone G...</description>
   </item>
   <item>
     <title>Beyond Late Fusion: Reciprocal Critique and Revocable Decoding for Multimodal Generative Recommendation</title>
@@ -176,7 +281,7 @@ We propose REAL, a Rubric- and Evidence-driven Agentic Labeling framework that i
     <link>https://arxiv.org/abs/2612.03698</link>
     <guid isPermaLink="false">2612.03698</guid>
     <pubDate>Wed, 02 Dec 2026 12:04:56 GMT</pubDate>
-    <description>When a large language model (LLM) with web search answers a question, it usually does not search for what the user wrote: it decides whether to search, writes its own queries (derived queries), and synthesizes an answer from the sources it selects, a process known as query fan-out. We propose an approach for the external audit of query fan-out through providers&amp;apos; public APIs, organized around seven principles: literalness, observability as data, noise floor, self-comparison, calibration, pre-comm...</description>
+    <description>When a large language model (LLM) with web search answers a question, it usually does not search for what the user wrote: it decides whether to search, writes its own queries (derived queries), and synthesizes an answer from the sources it selects, a process known as query fan-out. We propose an approach for the external audit of query fan-out through providers&amp;amp;apos; public APIs, organized around seven principles: literalness, observability as data, noise floor, self-comparison, calibration, pre-comm...</description>
   </item>
   <item>
     <title>Asymmetric Query and Static Gallery Calibration for Frozen Composed Image Retrieval</title>
@@ -225,7 +330,7 @@ We propose REAL, a Rubric- and Evidence-driven Agentic Labeling framework that i
     <link>https://arxiv.org/abs/2612.02670</link>
     <guid isPermaLink="false">2612.02670</guid>
     <pubDate>Tue, 01 Dec 2026 19:42:29 GMT</pubDate>
-    <description>AI answer engines learn about the web through three types of crawlers: training crawlers collect pages for future models, search crawlers keep the engine&amp;apos;s index up-to-date, and user fetchers retrieve a page when a user&amp;apos;s prompt triggers it. When a publisher changes a page, an answer engine can show the change only after one of these crawlers fetches the page again. Previous works have analyzed request counts and distinct pages, but none have measured how long a crawler takes to refetch a page. ...</description>
+    <description>AI answer engines learn about the web through three types of crawlers: training crawlers collect pages for future models, search crawlers keep the engine&amp;amp;apos;s index up-to-date, and user fetchers retrieve a page when a user&amp;amp;apos;s prompt triggers it. When a publisher changes a page, an answer engine can show the change only after one of these crawlers fetches the page again. Previous works have analyzed request counts and distinct pages, but none have measured how long a crawler takes to refetch a page. ...</description>
   </item>
   <item>
     <title>Generating Assignments for Domain-Specific Programming Languages with Retrieval-Augmented Generation</title>
@@ -309,7 +414,7 @@ We propose REAL, a Rubric- and Evidence-driven Agentic Labeling framework that i
     <link>https://arxiv.org/abs/2612.02013</link>
     <guid isPermaLink="false">2612.02013</guid>
     <pubDate>Tue, 01 Dec 2026 15:17:02 GMT</pubDate>
-    <description>Personalized query suggestion guides users toward what to search for by recommending queries tailored to their interests. Most prior work optimizes how appealing a suggested query is, but in production the query should also return search results the user finds valuable. On a large-scale gaming platform with a continually growing catalog, we train a small LLM to generate query suggestions from a user&amp;amp;apos;s recent play history via reinforcement learning, with the production search engine as the enviro...</description>
+    <description>Personalized query suggestion guides users toward what to search for by recommending queries tailored to their interests. Most prior work optimizes how appealing a suggested query is, but in production the query should also return search results the user finds valuable. On a large-scale gaming platform with a continually growing catalog, we train a small LLM to generate query suggestions from a user&amp;amp;amp;apos;s recent play history via reinforcement learning, with the production search engine as the enviro...</description>
   </item>
   <item>
     <title>D-ACR: Dialogue-Aware Context Retrieval for Long-Term Conversational Memory</title>
@@ -323,7 +428,7 @@ We propose REAL, a Rubric- and Evidence-driven Agentic Labeling framework that i
     <link>https://arxiv.org/abs/2612.01942</link>
     <guid isPermaLink="false">2612.01942</guid>
     <pubDate>Tue, 01 Dec 2026 14:44:01 GMT</pubDate>
-    <description>Advertising, recommendation, and commercial agents require reusable user understanding, yet implicit user behavior is noisy and fragmented. Lifelong user memory distills this behavior into traceable facts and incrementally aggregates them into structured memory objects. This is a long-horizon, multi-turn decision-making task. Conventional GRPO assigns a shared trajectory-level reward, obscuring individual turns&amp;amp;apos; contributions, carrying over scores from inherited memory, and entangling quality wi...</description>
+    <description>Advertising, recommendation, and commercial agents require reusable user understanding, yet implicit user behavior is noisy and fragmented. Lifelong user memory distills this behavior into traceable facts and incrementally aggregates them into structured memory objects. This is a long-horizon, multi-turn decision-making task. Conventional GRPO assigns a shared trajectory-level reward, obscuring individual turns&amp;amp;amp;apos; contributions, carrying over scores from inherited memory, and entangling quality wi...</description>
   </item>
   <item>
     <title>Constraint-Gated Recommendation for Patient-Oriented Health Recommender Systems: A Unified Formal Framework and a Simulation Study</title>
@@ -337,7 +442,7 @@ We propose REAL, a Rubric- and Evidence-driven Agentic Labeling framework that i
     <link>https://arxiv.org/abs/2612.01863</link>
     <guid isPermaLink="false">2612.01863</guid>
     <pubDate>Tue, 01 Dec 2026 14:12:01 GMT</pubDate>
-    <description>We ask which coherence measures identify models and topics that distinguish the subjects in a document. To measure intra-text coherence, we propose averaging association scores for nearby words in training texts, weighting each pair occurrence by the topic&amp;amp;apos;s posterior probabilities at both positions. We compared 24 models in each of seven corpora, including our RWGT-2026 collection of Russian Wikipedia articles labeled by subject. We averaged topic-level coherence over each model&amp;amp;apos;s 20 domain-spe...</description>
+    <description>We ask which coherence measures identify models and topics that distinguish the subjects in a document. To measure intra-text coherence, we propose averaging association scores for nearby words in training texts, weighting each pair occurrence by the topic&amp;amp;amp;apos;s posterior probabilities at both positions. We compared 24 models in each of seven corpora, including our RWGT-2026 collection of Russian Wikipedia articles labeled by subject. We averaged topic-level coherence over each model&amp;amp;amp;apos;s 20 domain-spe...</description>
   </item>
   <item>
     <title>BASIS: Bridging Hard and Soft Semantic IDs for Graph-based Recommendation</title>
@@ -414,7 +519,7 @@ We propose REAL, a Rubric- and Evidence-driven Agentic Labeling framework that i
     <link>https://arxiv.org/abs/2612.00834</link>
     <guid isPermaLink="false">2612.00834</guid>
     <pubDate>Tue, 01 Dec 2026 03:20:42 GMT</pubDate>
-    <description>Scaling up dense parameters has become an effective way to improve industrial ranking models. In advertising, however, a single ranking model often serves highly heterogeneous traffic: in Tencent&amp;amp;apos;s advertising system, over ten thousand ad slots span diverse platforms, scenarios, and media, and the top 20% of requests account for over 80% of revenue. Under such traffic, uniform scaling is both costly, because inference cost grows across all requests while incremental revenue concentrates in a few...</description>
+    <description>Scaling up dense parameters has become an effective way to improve industrial ranking models. In advertising, however, a single ranking model often serves highly heterogeneous traffic: in Tencent&amp;amp;amp;apos;s advertising system, over ten thousand ad slots span diverse platforms, scenarios, and media, and the top 20% of requests account for over 80% of revenue. Under such traffic, uniform scaling is both costly, because inference cost grows across all requests while incremental revenue concentrates in a few...</description>
   </item>
   <item>
     <title>SiftMax: Progressive MaxSim Reranking with Quantization Bounds for Multi-vector Retrieval</title>
@@ -470,14 +575,14 @@ We propose REAL, a Rubric- and Evidence-driven Agentic Labeling framework that i
     <link>https://arxiv.org/abs/2611.41860</link>
     <guid isPermaLink="false">2611.41860</guid>
     <pubDate>Mon, 30 Nov 2026 18:43:49 GMT</pubDate>
-    <description>When a person asks an AI assistant a question, the assistant may fetch a web page for that person and may then send the person to it. Site owners see both events in their logs, but to our knowledge prior studies count either crawler requests or referral traffic, not both on the same pages. We report an observational log study on http://glasp.co, a site of YouTube summary pages, covering tens of thousands of pages that ChatGPT&amp;amp;apos;s user-triggered agent (ChatGPT-User) fetched over four weeks (27 Octo...</description>
+    <description>When a person asks an AI assistant a question, the assistant may fetch a web page for that person and may then send the person to it. Site owners see both events in their logs, but to our knowledge prior studies count either crawler requests or referral traffic, not both on the same pages. We report an observational log study on http://glasp.co, a site of YouTube summary pages, covering tens of thousands of pages that ChatGPT&amp;amp;amp;apos;s user-triggered agent (ChatGPT-User) fetched over four weeks (27 Octo...</description>
   </item>
   <item>
     <title>LAMP: Language-Aligned Multi-Intent Parallel Decoding of Semantic IDs for Generative Recommendation</title>
     <link>https://arxiv.org/abs/2611.41409</link>
     <guid isPermaLink="false">2611.41409</guid>
     <pubDate>Mon, 30 Nov 2026 15:32:56 GMT</pubDate>
-    <description>Generative recommenders retrieve next items by predicting discrete semantic IDs (SIDs), yet existing decoders face an acute tension among index resolution, decoding efficiency, and multi-intent expressiveness. Autoregressive decoders serialize long codes across multiple backbone passes and risk pruning valid targets via beam search. Parallel decoders score flat codes in one pass, but predicting a single set of position-wise marginals breaks intra-item codeword coupling and can tie unsupported &amp;amp;quot;g...</description>
+    <description>Generative recommenders retrieve next items by predicting discrete semantic IDs (SIDs), yet existing decoders face an acute tension among index resolution, decoding efficiency, and multi-intent expressiveness. Autoregressive decoders serialize long codes across multiple backbone passes and risk pruning valid targets via beam search. Parallel decoders score flat codes in one pass, but predicting a single set of position-wise marginals breaks intra-item codeword coupling and can tie unsupported &amp;amp;amp;quot;g...</description>
   </item>
   <item>
     <title>The Photo Gap: How Much Retrieval Accuracy Consumer Photographs Cost Zero-Shot Fashion Encoders</title>
@@ -491,7 +596,7 @@ We propose REAL, a Rubric- and Evidence-driven Agentic Labeling framework that i
     <link>https://arxiv.org/abs/2611.41307</link>
     <guid isPermaLink="false">2611.41307</guid>
     <pubDate>Mon, 30 Nov 2026 14:43:48 GMT</pubDate>
-    <description>Interleaving experiments are widely used in place of A/B tests to accelerate comparisons between ranking systems. Yet, despite their theoretical guarantees, existing &amp;amp;quot;unbiased&amp;amp;quot; interleaving methods can produce misleading conclusions because their analyses rely on simplified user behavior assumptions that do not hold in real-world settings. As a result, an important limitation of existing methods has remained largely unrecognized: their guarantees can fail under realistic forms of user behavior s...</description>
+    <description>Interleaving experiments are widely used in place of A/B tests to accelerate comparisons between ranking systems. Yet, despite their theoretical guarantees, existing &amp;amp;amp;quot;unbiased&amp;amp;amp;quot; interleaving methods can produce misleading conclusions because their analyses rely on simplified user behavior assumptions that do not hold in real-world settings. As a result, an important limitation of existing methods has remained largely unrecognized: their guarantees can fail under realistic forms of user behavior s...</description>
   </item>
   <item>
     <title>A Multi-Layer Reference-Free Completeness Framework for Retrieval Tuning in ESG KPI Extraction</title>
@@ -512,7 +617,7 @@ We propose REAL, a Rubric- and Evidence-driven Agentic Labeling framework that i
     <link>https://arxiv.org/abs/2611.39979</link>
     <guid isPermaLink="false">2611.39979</guid>
     <pubDate>Sun, 29 Nov 2026 18:59:05 GMT</pubDate>
-    <description>Answers to many questions change over time, yet standard retrieval-augmented generation (RAG) ranks passages by semantic similarity alone and makes no explicit decision about whether to retrieve or which dates the evidence should cover. TempoRAG adds a temporal policy on top of one dense index: a two-head query router (retrieval necessity; current, historical, or timeless), a date window whose width follows the question&amp;amp;apos;s time cue, a sufficiency loop, and date-aware sentence selection. We compar...</description>
+    <description>Answers to many questions change over time, yet standard retrieval-augmented generation (RAG) ranks passages by semantic similarity alone and makes no explicit decision about whether to retrieve or which dates the evidence should cover. TempoRAG adds a temporal policy on top of one dense index: a two-head query router (retrieval necessity; current, historical, or timeless), a date window whose width follows the question&amp;amp;amp;apos;s time cue, a sufficiency loop, and date-aware sentence selection. We compar...</description>
   </item>
   <item>
     <title>Unified Slate and Top-k User Modeling Under the Mixed Multinomial Logit Model</title>
@@ -526,7 +631,7 @@ We propose REAL, a Rubric- and Evidence-driven Agentic Labeling framework that i
     <link>https://arxiv.org/abs/2611.39580</link>
     <guid isPermaLink="false">2611.39580</guid>
     <pubDate>Sun, 29 Nov 2026 11:53:10 GMT</pubDate>
-    <description>Large Language Models (LLMs) have recently been introduced into graph-based recommendation to enhance the semantic understanding of traditional graph-based recommendation methods, typically by converting graphs into textual sequences. However, such methods still face two major challenges: (1) long input sequences exacerbate the Lost-in-the-Middle&amp;amp;apos;&amp;amp;apos; problem, causing the model to underutilize information in the middle of long contexts, (2) the multi-hop and multi-relational topological dependencie...</description>
+    <description>Large Language Models (LLMs) have recently been introduced into graph-based recommendation to enhance the semantic understanding of traditional graph-based recommendation methods, typically by converting graphs into textual sequences. However, such methods still face two major challenges: (1) long input sequences exacerbate the Lost-in-the-Middle&amp;amp;amp;apos;&amp;amp;amp;apos; problem, causing the model to underutilize information in the middle of long contexts, (2) the multi-hop and multi-relational topological dependencie...</description>
   </item>
   <item>
     <title>Toryx Stratum: Evidence Selection for Local Multi-Document QA</title>
@@ -576,7 +681,7 @@ We test this with a control that keeps the answering model and th...</descriptio
     <link>https://arxiv.org/abs/2611.38232</link>
     <guid isPermaLink="false">2611.38232</guid>
     <pubDate>Fri, 27 Nov 2026 19:49:38 GMT</pubDate>
-    <description>People&amp;amp;apos;s navigation over online videos often leaves socially accessible cues, such as reactions, comment snippets. Drawing on Information Foraging Theory and prior work, these traces could act as &amp;amp;quot;social scent&amp;amp;quot; for cross-video navigation, yet they sit below the fold and accumulate beyond what people can leverage. This raises the need to understand how these ad hoc comments actually influence navigational behavior if available and how to make them accessible and actionable. We present SocialWeave...</description>
+    <description>People&amp;amp;amp;apos;s navigation over online videos often leaves socially accessible cues, such as reactions, comment snippets. Drawing on Information Foraging Theory and prior work, these traces could act as &amp;amp;amp;quot;social scent&amp;amp;amp;quot; for cross-video navigation, yet they sit below the fold and accumulate beyond what people can leverage. This raises the need to understand how these ad hoc comments actually influence navigational behavior if available and how to make them accessible and actionable. We present SocialWeave...</description>
   </item>
   <item>
     <title>CRAFTS: Candidate-Ranking Agent with Feedback-Refined Transferable Skills</title>
@@ -597,119 +702,14 @@ We test this with a control that keeps the answering model and th...</descriptio
     <link>https://arxiv.org/abs/2611.41578</link>
     <guid isPermaLink="false">2611.41578</guid>
     <pubDate>Mon, 30 Nov 2026 16:37:47 GMT</pubDate>
-    <description>Next Point-of-Interest (POI) recommendation is a fundamental task in location-based services. Recently, large language model (LLM)-based generative methods have shown promising progress. However, existing LLM-based methods often overlook POI categories as direct carriers of user mobility intents and neglect collaborative semantics between users and POIs, leading to a disconnect between users&amp;amp;amp;apos; mobility intents and their behavioral patterns. To address this issue, we propose AlignGPR, a progressiv...</description>
+    <description>Next Point-of-Interest (POI) recommendation is a fundamental task in location-based services. Recently, large language model (LLM)-based generative methods have shown promising progress. However, existing LLM-based methods often overlook POI categories as direct carriers of user mobility intents and neglect collaborative semantics between users and POIs, leading to a disconnect between users&amp;amp;amp;amp;apos; mobility intents and their behavioral patterns. To address this issue, we propose AlignGPR, a progressiv...</description>
   </item>
   <item>
     <title>Codebook-Based Semantic IDs in Generative Recommendation: Enabling Interface, Emerging Bottleneck</title>
     <link>https://arxiv.org/abs/2611.40864</link>
     <guid isPermaLink="false">2611.40864</guid>
     <pubDate>Mon, 30 Nov 2026 10:21:29 GMT</pubDate>
-    <description>Codebook-based semantic IDs (SIDs), short discrete code sequences produced by quantization over item representations, made generative recommendation practical by turning catalog-scale retrieval into low-cardinality generation. Yet the same interface now concentrates the field&amp;amp;amp;apos;s hardest questions. We revisit the canonical two-stage pipeline for SID-based recommendation - item tokenization using RQ-VAE, K-means variants, or related methods, followed by training a generator to emit the resulting co...</description>
-  </item>
-  <item>
-    <title>Ledger: Learned Budget Allocation For Approximate Nearest Neighbor Search</title>
-    <link>https://arxiv.org/abs/2611.41192</link>
-    <guid isPermaLink="false">2611.41192</guid>
-    <pubDate>Mon, 30 Nov 2026 13:43:10 GMT</pubDate>
-    <description>Approximate nearest neighbor (ANN) search is increasingly used to power retrieval-augmented generation (a.k.a. RAG) pipelines, which are used to ground LLMs in external data. To keep retrieval accurate, existing methods set the search effort of a query before it runs, with the goal of hitting a predefined &amp;amp;amp;quot;recall target&amp;amp;amp;quot; at any cost. For a growing class of compute- or time-constrained workloads, this is not possible. Instead, their goal is to maximize recall under a fixed budget. Recall gains ar...</description>
-  </item>
-  <item>
-    <title>Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation</title>
-    <link>https://arxiv.org/abs/2611.41084</link>
-    <guid isPermaLink="false">2611.41084</guid>
-    <pubDate>Mon, 30 Nov 2026 12:48:11 GMT</pubDate>
-    <description>Large language models (LLMs) have spurred interest in generative recommenders that use item descriptions alongside interaction histories to predict what a user will choose next. Generative recommenders retrieve items by predicting semantic identifiers (SIDs) one symbol at a time. Users who reach the same SID prefix face the same catalog-valid continuations, yet their histories can favor different subtrees. An observed item&amp;amp;amp;apos;s path supplies a ranking signal only at prefixes with competing continua...</description>
-  </item>
-  <item>
-    <title>Compare Before You Pack: Single-Pass Joint Evidence Selection for Long-Term Conversational Memory</title>
-    <link>https://arxiv.org/abs/2611.40954</link>
-    <guid isPermaLink="false">2611.40954</guid>
-    <pubDate>Mon, 30 Nov 2026 11:35:02 GMT</pubDate>
-    <description>Long-term conversational agents answer queries over hundreds of sessions where few turns support the answer. Verbatim retrieval scores turns individually for topical relevance, missing state updates, multi-turn links, and cross-query calibration, forcing systems to feed noisy, outdated turns inside a fixed top-$k$ window. Most memory systems therefore rely on offline LLM memory construction to resolve conflicts, link sessions, and compact context, burning tens of millions of tokens and irreversi...</description>
-  </item>
-  <item>
-    <title>Adapting Graph Construction with Learned Matrices for Cross-Modal Vector Search</title>
-    <link>https://arxiv.org/abs/2611.40712</link>
-    <guid isPermaLink="false">2611.40712</guid>
-    <pubDate>Mon, 30 Nov 2026 08:58:26 GMT</pubDate>
-    <description>Recent advances in multimodal retrieval-augmented generation (RAG) have increased the demand for efficient out-of-distribution (OOD) vector search, in which query and base vectors follow different distributions. Mainstream graph-based indexes perform well for in-distribution (ID) queries but often require substantially more distance computations for OOD queries to achieve the same recall. Although existing OOD methods use sampled queries to improve graph construction, searches still need to exam...</description>
-  </item>
-  <item>
-    <title>Synchronous Verified Semantic Caching: An Empirical Study</title>
-    <link>https://arxiv.org/abs/2611.40702</link>
-    <guid isPermaLink="false">2611.40702</guid>
-    <pubDate>Mon, 30 Nov 2026 08:47:18 GMT</pubDate>
-    <description>Semantic caches reuse an LLM&amp;amp;amp;apos;s past answer when a new query is similar enough to an old one, but similarity is not correctness: on the benchmarks studied here, a loose static threshold serves a wrong answer on 11-34% of requests. Prior work either learns better thresholds (vCache) or adds an LLM judge that runs asynchronously, off the serving path, and is evaluated with an oracle in place of the judge (Krites). We measure the missing case: a real, lightweight verifier that checks gray-zone hits ...</description>
-  </item>
-  <item>
-    <title>When Does Query Expansion Help Agent Memory? A Multi-Seed Study of Selective Expansion and Gate Reliability</title>
-    <link>https://arxiv.org/abs/2611.40323</link>
-    <guid isPermaLink="false">2611.40323</guid>
-    <pubDate>Mon, 30 Nov 2026 03:03:01 GMT</pubDate>
-    <description>Long-horizon software agents store execution traces and later retrieve them with natural-language questions, so the query and the memory are written in different &amp;amp;amp;quot;languages&amp;amp;amp;quot;. LLM query expansion can bridge this gap, but it costs generation on every query. We study Selective Query-Side Expansion (SQE), which expands a query with hypothetical execution traces and paraphrases only when the top-1 dense retrieval score is low, then fuses all rankings with Reciprocal Rank Fusion. Across 8 resampled me...</description>
-  </item>
-  <item>
-    <title>ANTIDOTE: A Defense Harness for Retrieval Diversification and Evidence Consolidation in Agentic Recommender Systems</title>
-    <link>https://arxiv.org/abs/2611.40294</link>
-    <guid isPermaLink="false">2611.40294</guid>
-    <pubDate>Mon, 30 Nov 2026 02:35:39 GMT</pubDate>
-    <description>Agentic recommender systems operate as proxies to bridge users with platforms. They receive requests and construct recommendations by actively querying external tools to retrieve candidates and gather evidence for reranking. However, reliance on externally retrieved candidates and review evidence introduces two distinct failure modes in the retrieve-then-rerank pipeline: limited candidate exposure at retrieval and susceptibility to review-text manipulation during reranking. To systematically inv...</description>
-  </item>
-  <item>
-    <title>Clipstral: Image, Video, and Multilingual Text Embedder</title>
-    <link>https://arxiv.org/abs/2611.40240</link>
-    <guid isPermaLink="false">2611.40240</guid>
-    <pubDate>Mon, 30 Nov 2026 01:18:00 GMT</pubDate>
-    <description>Embedding images, videos and text in a shared space enables retrieval, curation and zero-shot classification over large media collections. Real collections are heterogeneous, with images and videos across a wide range of resolutions and descriptions that can be long and multilingual. Yet, no compact open model excels at both retrieval and classification across this full range. We introduce Clipstral, a 1.2B open-weight dual encoder built for this setting. The vision tower is a vision transformer...</description>
-  </item>
-  <item>
-    <title>Skill-Venus: Towards Agent-Oriented Skill Search</title>
-    <link>https://arxiv.org/abs/2611.38132</link>
-    <guid isPermaLink="false">2611.38132</guid>
-    <pubDate>Fri, 27 Nov 2026 18:04:04 GMT</pubDate>
-    <description>As large language model (LLM) agents increasingly rely on external skills to solve complex tasks, effectively retrieving useful skills from large repositories has become essential. However, existing skill search methods primarily rely on the initial user request, overlooking the evolving capability needs that arise as agents execute tasks. To address this limitation, we introduce Skill-Venus, an agent-oriented skill search framework that enables a new paradigm of on-demand skill acquisition thro...</description>
-  </item>
-  <item>
-    <title>Rethinking Decomposition: A Controlled Pilot Study of Agentic Text-to-SQL</title>
-    <link>https://arxiv.org/abs/2611.38183</link>
-    <guid isPermaLink="false">2611.38183</guid>
-    <pubDate>Fri, 27 Nov 2026 19:04:33 GMT</pubDate>
-    <description>Agentic Text-to-SQL systems often decompose complex questions into intermediate sub-questions before SQL generation. However, the independent contribution of decomposition remains unclear, as existing approaches typically combine it with other architectural components. To address this gap, we propose a controlled experimental framework to isolate the effects of decomposition and conduct a controlled pilot study. The evaluation compares 100 human-crafted natural-language question-gold SQL pairs f...</description>
-  </item>
-  <item>
-    <title>Beyond Alternative Text: Institutional Semantic Preparation and Local Question Answering for STEM Documents</title>
-    <link>https://arxiv.org/abs/2611.39552</link>
-    <guid isPermaLink="false">2611.39552</guid>
-    <pubDate>Sun, 29 Nov 2026 11:10:44 GMT</pubDate>
-    <description>A scientific graphic can be consulted for its overall pattern, a particular value, or a comparison. For a blind user relying on screen-reader software, a short description may omit the needed detail, while an exhaustive one can turn a simple lookup into lengthy listening. We present a proof-of-concept preparer/reader architecture that separates the amount of information stored from the amount the reader must hear. The institution bears the cost and processing time of using a large, multimodal, r...</description>
-  </item>
-  <item>
-    <title>The Revision Is the Evidence: Evolution-Aware Retrieval for Auditing 5G Security Standards</title>
-    <link>https://arxiv.org/abs/2611.39386</link>
-    <guid isPermaLink="false">2611.39386</guid>
-    <pubDate>Sun, 29 Nov 2026 06:21:28 GMT</pubDate>
-    <description>Standards are versioned corpora: every change to a 3GPP specification is a public Change Request stating what changed, why, and which clauses it touches. An audit asks which clause version holds at a date, what a revision touched, and which text supports each claim; document retrieval cannot tell superseded from current versions. We treat the revision history as the evidence. 3GPP-EvoCorp organizes 198,553 parsed Change Requests, 26,932 of them security-relevant, into an audited bitemporal Proto...</description>
-  </item>
-  <item>
-    <title>ViCam3D: Geometry-Supervised Virtual Cameras for Text-3D Scene Retrieval</title>
-    <link>https://arxiv.org/abs/2611.38902</link>
-    <guid isPermaLink="false">2611.38902</guid>
-    <pubDate>Sat, 28 Nov 2026 15:19:19 GMT</pubDate>
-    <description>Text-3D scene retrieval requires bridging the profound modality gap between natural language and unstructured point clouds. While rendering virtual views offers a promising bridge to leverage powerful pretrained image-text models, the retrieval value of these views strictly depends on which scene surfaces they expose. We present ViCam3D (Virtual Cameras for 3D), a geometry-supervised camera pipeline for bidirectional text-3D scene retrieval. To capture discriminative views without manual annotat...</description>
-  </item>
-  <item>
-    <title>The Last Mile of Retrieval: A Survey of Evolving Retrieval Roles in the LLM Era</title>
-    <link>https://arxiv.org/abs/2611.retrieval-roles-llm-era</link>
-    <guid isPermaLink="false">2611.retrieval-roles-llm-era</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    <description>Information retrieval (IR) finds unstructured material within large collections to satisfy an information need. Yet the last mile from relevant material to task completion often remains with the user. Large language models (LLMs) increasingly take on this last mile, reshaping the role of retrieval. We organize the literature around four roles: retrieval as Output for human users, Context for generation, a Tool for LLMs, and Test-Time Compute (TTC) for corpus interaction. In this last role, LLMs ...</description>
-  </item>
-  <item>
-    <title>Clipstral: Image, Video, and Multilingual Text Embedder</title>
-    <link>https://arxiv.org/abs/2611.clipstral-mistral-multimodal-embed-1b</link>
-    <guid isPermaLink="false">2611.clipstral-mistral-multimodal-embed-1b</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    <description>Embedding images, videos and text in a shared space enables retrieval, curation and zero-shot classification over large media collections. Real collections are heterogeneous, with images and videos across a wide range of resolutions and descriptions that can be long and multilingual. Yet, no compact open model excels at both retrieval and classification across this full range. We introduce Clipstral, a 1.2B open-weight dual encoder built for this setting. The vision tower is a vision transformer...</description>
+    <description>Codebook-based semantic IDs (SIDs), short discrete code sequences produced by quantization over item representations, made generative recommendation practical by turning catalog-scale retrieval into low-cardinality generation. Yet the same interface now concentrates the field&amp;amp;amp;amp;apos;s hardest questions. We revisit the canonical two-stage pipeline for SID-based recommendation - item tokenization using RQ-VAE, K-means variants, or related methods, followed by training a generator to emit the resulting co...</description>
   </item>
   </channel>
 </rss>
