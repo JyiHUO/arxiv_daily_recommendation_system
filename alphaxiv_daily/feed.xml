@@ -6,7 +6,252 @@
     <description>每6小时更新，推荐 alphaxiv 上最近30天 cs.IR 热门论文</description>
     <language>zh-CN</language>
     <atom:link href="https://github.com/JyiHUO/arxiv_daily_recommendation_system/raw/main/alphaxiv_daily/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 15 Dec 2026 13:37:39 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:18:44 GMT</lastBuildDate>
+  <item>
+    <title>SciHelix: Role-Aware Evidence Routing for Heterogeneous Knowledge Composition in Scientific Agents</title>
+    <link>https://arxiv.org/abs/2612.24405</link>
+    <guid isPermaLink="false">2612.24405</guid>
+    <pubDate>Tue, 15 Dec 2026 12:48:08 GMT</pubDate>
+    <description>Scientific agents may retrieve the right formula yet overlook a tool that supplies a missing input, especially when the tool comes from another field and uses different terminology. We introduce SciHelix, a role-aware routing plug-in that searches across sources, domains, and knowledge types for resources whose outputs can supply inputs missing from an existing selector&apos;s plan. From paired solver trials, SciHelix learns to combine these input-output matches with semantic relevance to decide whet...</description>
+  </item>
+  <item>
+    <title>BlitzRank++ with Decision Models: Effective Reranking at Lower Cost</title>
+    <link>https://arxiv.org/abs/2612.22833</link>
+    <guid isPermaLink="false">2612.22833</guid>
+    <pubDate>Mon, 14 Dec 2026 18:11:30 GMT</pubDate>
+    <description>Decision models such as Jev return probabilities over explicit answer options, allowing retrieved candidates to be judged through relevance grades or direct choices. We show that these models are effective and efficient rerankers out of the box, without taskspecific fine-tuning. Across TREC DL, BEIR, BRIGHT, and Mr. TyDi, the cheapest tested decision model, pplx-decider, exceeds Cohere Rerank 5 Pro and Voyage rerank-3, two hosted pointwise rerankers from fall 2026, by 1.8 and 0.6 points in four-...</description>
+  </item>
+  <item>
+    <title>SurveyAtlas: A Living Literature Review System for Fast-Moving Fields</title>
+    <link>https://arxiv.org/abs/2612.surveyatlas-living-literature-reviews</link>
+    <guid isPermaLink="false">2612.surveyatlas-living-literature-reviews</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Fast-moving research fields such as embodied navigation produce new methods and benchmark results faster than static reviews can follow, and differing evaluation protocols make reported scores hard to compare. We present SurveyAtlas, an open-source system that maintains living literature reviews from a field-specific configuration. LLM agents find, screen and read papers, and protocol-aware result extraction links each result to its evidence and evaluation protocol, so that leaderboards rank onl...</description>
+  </item>
+  <item>
+    <title>Query Likelihood, Three Decades Later</title>
+    <link>https://arxiv.org/abs/2612.25077</link>
+    <guid isPermaLink="false">2612.25077</guid>
+    <pubDate>Tue, 15 Dec 2026 18:38:14 GMT</pubDate>
+    <description>Nearly three decades ago, Ponte and Croft proposed a language modeling approach to information retrieval where relevance was reinterpreted in terms of query generation probabilities. At the core of their approach was the estimation of query likelihood: the probability $\Pr(Q \mid D)$ that a language model (LM) estimated from a document $D$ would &quot;generate&quot; the observed query $Q$. While language models have advanced considerably since Ponte and Croft&apos;s work, the field has largely moved away from ...</description>
+  </item>
+  <item>
+    <title>CoSearch: Cooperative Estimation across Memory and SSD for Graph-Based Vector Search</title>
+    <link>https://arxiv.org/abs/2612.24657</link>
+    <guid isPermaLink="false">2612.24657</guid>
+    <pubDate>Tue, 15 Dec 2026 15:20:21 GMT</pubDate>
+    <description>SSD-based graph search uses compact in-memory codes to select vector records for retrieval, but longer codes improve routing at the cost of collection-wide memory. We present CoSearch, which combines estimates from point codes in memory and edge codes stored with parent SSD records. CoSearch builds on CoEst, a unified unbiased inner-product estimator with variance and probability bounds that guide codebook design and fusion. As edge information arrives from multiple parents, CoSearch incremental...</description>
+  </item>
+  <item>
+    <title>Neighborhood-Based Collaborative Filtering Bandits</title>
+    <link>https://arxiv.org/abs/2612.22584</link>
+    <guid isPermaLink="false">2612.22584</guid>
+    <pubDate>Mon, 14 Dec 2026 16:09:27 GMT</pubDate>
+    <description>We investigate a novel collaborative filtering bandit algorithm using neighborhood-based aggregation. Our method determines pairwise user similarities from past interactions and uses them to personalize the predictions of an adapted (contextual) bandit algorithm. Personalization is achieved by reweighting past observations, thereby skewing the aggregated information towards interactions with similar users. Only taking into account similar users is not enough however and we explicitly incorporate...</description>
+  </item>
+  <item>
+    <title>MapSearchBench: Evaluating and Enhancing LLMs for Intelligent Map Search with Real-World User Interactions</title>
+    <link>https://arxiv.org/abs/2612.21859</link>
+    <guid isPermaLink="false">2612.21859</guid>
+    <pubDate>Mon, 14 Dec 2026 09:52:26 GMT</pubDate>
+    <description>Online map search is moving beyond keyword retrieval toward conversational and agentic interaction, where users express spatial constraints, local-service needs, and multi-step planning intents in natural language. Existing geospatial and local-search benchmarks do not fully capture this pipeline, which involves query routing, intent understanding, evidence-grounded response generation, and end-to-end system behavior. We introduce MapSearchBench, a real-world benchmark built from anonymized user...</description>
+  </item>
+  <item>
+    <title>Enhancing Transition Pattern Memorization and Generalization in Generative Recommendation</title>
+    <link>https://arxiv.org/abs/2612.21865</link>
+    <guid isPermaLink="false">2612.21865</guid>
+    <pubDate>Mon, 14 Dec 2026 09:56:54 GMT</pubDate>
+    <description>Autoregressive generative recommendation (AGR) based on semantic IDs (SIDs) promotes knowledge sharing and generalization via shared tokens but may hinder transition pattern memorization due to weaker item distinctions. Meanwhile, most recommendations involve unseen transitions, which models predict far less accurately than seen ones, making generalization crucial to overall performance. To this end, we propose TMGRec, comprising TMGRec-B and a collaborative retrieval-augmented generation module...</description>
+  </item>
+  <item>
+    <title>Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory</title>
+    <link>https://arxiv.org/abs/2612.25039</link>
+    <guid isPermaLink="false">2612.25039</guid>
+    <pubDate>Tue, 15 Dec 2026 18:20:59 GMT</pubDate>
+    <description>A memory plugin inside another agent&apos;s harness does not own the transcript: the host replays, retries, merges and restarts it. How can such a plugin show that it loses no message and stores no silent copy? Our answer: against a definition of one message occurrence and an audit of its store against the host&apos;s transcript. We give both for LCM-X, our Lossless Context Management (LCM) plugin for Hermes Agent, through v0.30.4. We state the retention half of losslessness as an occurrence contract: eac...</description>
+  </item>
+  <item>
+    <title>FiGen: Fine-Grained Generation for Interaction-Enhanced Pre-Ranking in Short-Video Search</title>
+    <link>https://arxiv.org/abs/2612.22932</link>
+    <guid isPermaLink="false">2612.22932</guid>
+    <pubDate>Mon, 14 Dec 2026 18:57:03 GMT</pubDate>
+    <description>Short-video search pre-ranking must score thousands of candidate videos per query under strict latency constraints. The prevailing two-tower architecture, though efficient, lacks early cross-side interaction and struggles to capture query-conditioned matching signals. Existing interaction-enhanced methods mostly follow a discriminative alignment paradigm that fits one tower toward averaged representations, which weakens fine-grained supervision and obscures the inherent semantic diversity among ...</description>
+  </item>
+  <item>
+    <title>The R in RAG Is Silent: A Scoping Review of Evaluation Practice in Medical IR and RAG</title>
+    <link>https://arxiv.org/abs/2612.r-in-rag-is-silent</link>
+    <guid isPermaLink="false">2612.r-in-rag-is-silent</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Retrieval-augmented generation (RAG) and information retrieval (IR) systems are entering clinical use, but how the medical literature evaluates them has been measured only in small samples. We conduct a scoping review of 1,418 publications from 2020 to 2025 identified through PubMed, DBLP, and Scopus that build and evaluate a retrieval-based system using medical data. An extraction model applies a fixed scheme to each publication with a verbatim quote for each item. Two reviewers verify the scre...</description>
+  </item>
+  <item>
+    <title>Form Bias in Information Retrieval and RAG: Preferences, Mechanisms, Mitigations, and Challenges</title>
+    <link>https://arxiv.org/abs/2612.24877</link>
+    <guid isPermaLink="false">2612.24877</guid>
+    <pubDate>Tue, 15 Dec 2026 16:55:28 GMT</pubDate>
+    <description>Retrievers decide which documents reach a user or a language model in search and retrieval-augmented generation (RAG). A growing body of work shows that retrievers also score documents by how they are written or presented, a tendency we call form bias. They may favor model-generated text over human text, short passages over long ones, evidence placed early in a document, literal term overlap, and particular surface formats. These preferences propagate downstream: they shape which sources a gener...</description>
+  </item>
+  <item>
+    <title>A Framework for Skill Gap Detection and Training Recommendation Using Large Language Models and Reasoning</title>
+    <link>https://arxiv.org/abs/2612.24647</link>
+    <guid isPermaLink="false">2612.24647</guid>
+    <pubDate>Tue, 15 Dec 2026 15:16:04 GMT</pubDate>
+    <description>In a labor market shaped by automation and digital transformation, lifelong learning is essential for employability and workforce resilience. However, two major challenges limit effective upskilling and reskilling: identifying the competencies required for evolving occupations and selecting training opportunities aligned with individual learning needs. Job advertisements, resumes, and course descriptions often contain implicit, ambiguous, or inconsistent references to skills, making competency m...</description>
+  </item>
+  <item>
+    <title>Composed Image Retrieval for Cultural Heritage Collections through Query Reformulation with Generative Multimodal Large Language Models</title>
+    <link>https://arxiv.org/abs/2612.24609</link>
+    <guid isPermaLink="false">2612.24609</guid>
+    <pubDate>Tue, 15 Dec 2026 14:56:40 GMT</pubDate>
+    <description>Composed Image Retrieval (CIR) aims to retrieve target images from an image gallery by combining a reference image with a textual modifier describing desired semantic changes. While recent CIR approaches operate primarily in a shared multimodal embedding space to perform CIR tasks, this paper empirically investigates a generative single-modality formulation for cultural heritage collections. Using a CIR benchmark designed for Galleries, Libraries, Archives, and Museums (GLAM) collections, we eva...</description>
+  </item>
+  <item>
+    <title>AISS: An Ontology for Aircraft Turnaround Operations and Event Confirmation</title>
+    <link>https://arxiv.org/abs/2612.24231</link>
+    <guid isPermaLink="false">2612.24231</guid>
+    <pubDate>Tue, 15 Dec 2026 11:03:55 GMT</pubDate>
+    <description>During aircraft turnaround, airport partners need to know which operations can proceed, which resources they require, and what evidence confirms that their prerequisites have been met. We present the Airport Information Semantic Scheme (AISS), an OWL ontology that represents ground operations, their dependencies and resource requirements, and the sources that report events. Five competency queries returned the expected answers for a synthetic turnaround scenario. A separate comparison across ten...</description>
+  </item>
+  <item>
+    <title>How Feedback Granularity Shapes Sample Thresholds for Average Precision</title>
+    <link>https://arxiv.org/abs/2612.24073</link>
+    <guid isPermaLink="false">2612.24073</guid>
+    <pubDate>Tue, 15 Dec 2026 09:20:03 GMT</pubDate>
+    <description>Two logging policies can retain the same number of positive labels on average yet require different sample sizes for the same gain in average precision (AP). We study one ranking of $n$ items learned from $\lfloor cn\rfloor$ independent records. Each record reveals a uniform subset of its $p$ positives, with size $R\ge2$ drawn independently. For fixed $p,c$ and equal item marginals, the minimax ratio of expected AP to optimal population AP tends to $b=2/(p+1)$. The excess over $b$ has order $1/\...</description>
+  </item>
+  <item>
+    <title>Hook First, Play Real: Balancing Personalization and Gameplay Fidelity in Game Video Advertising</title>
+    <link>https://arxiv.org/abs/2612.23903</link>
+    <guid isPermaLink="false">2612.23903</guid>
+    <pubDate>Tue, 15 Dec 2026 07:17:04 GMT</pubDate>
+    <description>Game video advertising plays an important role in attracting potential players on short-video platforms. Existing rule-based editing approaches preserve gameplay fidelity but offer limited personalization and diversity, whereas directly generating video ads may introduce hallucinated game visuals and mechanics, potentially misleading users. To balance these objectives, we introduce a hybrid generation paradigm that combines personalized generative hooks with authentic gameplay footage, enabling ...</description>
+  </item>
+  <item>
+    <title>Searching Places in Historical Photo Archives by Fusing Complementary Visual Features</title>
+    <link>https://arxiv.org/abs/2612.23898</link>
+    <guid isPermaLink="false">2612.23898</guid>
+    <pubDate>Tue, 15 Dec 2026 07:15:05 GMT</pubDate>
+    <description>Finding other photographs of the same building or place in a historical archives supports metadata enrichment and search. This is usually treated as instance-level image retrieval and solved with a single model which generates an image embedding trained to match the same place across viewpoints. However, it remains unclear how well such approaches perform on historical photo collections. We hypothesise that deep neural networks trained on related tasks have learned complementary features for thi...</description>
+  </item>
+  <item>
+    <title>Vector length shifts MTEB classification rankings under a fixed-penalty probe</title>
+    <link>https://arxiv.org/abs/2612.23818</link>
+    <guid isPermaLink="false">2612.23818</guid>
+    <pubDate>Tue, 15 Dec 2026 06:07:51 GMT</pubDate>
+    <description>Text-embedding models for routing and filtering documents are often chosen with the Massive Text Embedding Benchmark (MTEB). Its classification tasks score a model by training a logistic-regression probe with a fixed $\ell_2$ penalty on a few frozen vectors per class, and rescaling the vectors by $c$ is equivalent to dividing that penalty by $c^2$. An audit of the 254 English models with all classification scores finds 58 that return unnormalised vectors by their configuration and 7 more that pr...</description>
+  </item>
+  <item>
+    <title>Are LLM Rankers Worth It? Compact Fine-Tuned Rankers on Two Financial Retrieval Tasks</title>
+    <link>https://arxiv.org/abs/2612.23681</link>
+    <guid isPermaLink="false">2612.23681</guid>
+    <pubDate>Tue, 15 Dec 2026 04:01:00 GMT</pubDate>
+    <description>Large language models (LLMs) offer flexible relevance ranking but impose substantial inference costs. Is this cost justified, or can supervised learning offer a more economical alternative? We study two financial retrieval settings. On FiQA, an open-corpus benchmark, fine-tuning a compact MiniLM reranker yields limited gains over its pretrained starting point (at most 0.351 versus 0.347 nDCG@10), consistent with limits on both evidence accessibility and supervision: a quarter of test queries hav...</description>
+  </item>
+  <item>
+    <title>DocsQA: A Benchmark for Documentation Retrieval and Answer Coverage in Developer Support</title>
+    <link>https://arxiv.org/abs/2612.23599</link>
+    <guid isPermaLink="false">2612.23599</guid>
+    <pubDate>Tue, 15 Dec 2026 02:36:44 GMT</pubDate>
+    <description>Developer-support agents must find product documentation and explain the conditions and steps needed to resolve a question. Retrieving a relevant page alone tells us little about which steps the answer covers or how many tokens the agent used. We introduce DocsQA, a benchmark linking 467 real questions from GitHub Discussions to 4,860 documentation pages across four software products, 601 normalized question-page labels, and 1,926 model-generated answer requirements. We evaluate five static retr...</description>
+  </item>
+  <item>
+    <title>Return of the Graph: Cost-Effective Large-k ANNS for Production Search and Recommendation</title>
+    <link>https://arxiv.org/abs/2612.21696</link>
+    <guid isPermaLink="false">2612.21696</guid>
+    <pubDate>Mon, 14 Dec 2026 07:55:16 GMT</pubDate>
+    <description>Production search and recommendation return hundreds to thousands of results for downstream reranking. Existing disk-based ANNS systems then spend most I/Os fetching on-disk full-precision vectors of candidates already discovered, which lowers throughput and raises latency. Under typical search and recommendation settings, adjacency lists take most of a graph index&apos;s space. RevANN keeps vectors in DRAM and packs the adjacency lists of nearby vectors into shared SSD pages. At 90% recall it serves...</description>
+  </item>
+  <item>
+    <title>Count Bytes, Not Vectors: At Equal Storage, Many Low-Bit Vectors Beat Few Full-Precision Ones</title>
+    <link>https://arxiv.org/abs/2612.23342</link>
+    <guid isPermaLink="false">2612.23342</guid>
+    <pubDate>Mon, 14 Dec 2026 21:25:07 GMT</pubDate>
+    <description>Late-interaction retrievers such as ColPali store about a thousand vectors per page, totalling 258 KB in bf16. A page&apos;s size in bits is its number of vectors x dimensions per vector x bits per dimension, so a compressor can reduce any of the three. With the dimensions fixed by the retriever, most compressors either keep fewer vectors or store every vector in fewer bits, and are evaluated on that axis alone. We compare compressors at equal bytes per page, from 256 B to 16 KB. When k-means merges ...</description>
+  </item>
+  <item>
+    <title>HabitSim: Habit-Aware LLMs for User Simulation in Short-Video Recommendation</title>
+    <link>https://arxiv.org/abs/2612.21573</link>
+    <guid isPermaLink="false">2612.21573</guid>
+    <pubDate>Mon, 14 Dec 2026 06:29:52 GMT</pubDate>
+    <description>The emergence of Large Language Models (LLMs) has made user simulation a promising paradigm for evaluating recommendation strategies without costly online experiments. Short-video recommendation is especially challenging because users watch continuous video sequences within each visit while exhibiting persistent consumption patterns across sessions. Existing LLM-based simulators rely on prompting or token-level fine-tuning to model item-level or single-session responses, leaving cross-session be...</description>
+  </item>
+  <item>
+    <title>Retrieval-Optimal is not Knowledge-Optimal: Disentangled Agentic Search with Confidence Shaping</title>
+    <link>https://arxiv.org/abs/2612.20834</link>
+    <guid isPermaLink="false">2612.20834</guid>
+    <pubDate>Sun, 13 Dec 2026 14:50:45 GMT</pubDate>
+    <description>Agentic retrieval-augmented generation trains large language models to act as search agents that iteratively decide when and what to retrieve. These agents must operate with imperfect retrieval systems. A knowledge-optimal trajectory, whose subqueries follow a logically sound decomposition plan, may fail to retrieve the evidence needed to answer the question. In contrast, a retrieval-optimal trajectory may rely on seemingly tangential subqueries to obtain the necessary evidence. Existing methods...</description>
+  </item>
+  <item>
+    <title>A Framework for Legal-Intent-Aware Retrieval and Agentic Source Selection</title>
+    <link>https://arxiv.org/abs/2612.21490</link>
+    <guid isPermaLink="false">2612.21490</guid>
+    <pubDate>Mon, 14 Dec 2026 04:54:11 GMT</pubDate>
+    <description>Retrieving legal sources supporting a query is a problem of relevance rather than similarity. The correct source supplies a specific proposition required by the query. Effective legal retrieval requires identifying multiple implicit source needs, locating sparse proposition cues within long contexts, and distinguishing relied-upon precedents from cases that merely restate the same doctrine. Motivated by these challenges, we introduce LIRAS, a Legal-Intent-aware Retrieval and Agentic Source Selec...</description>
+  </item>
+  <item>
+    <title>TEMPO-P: Evidence-Aware Temporal Path Optimization for Ordered Multimodal Event Retrieval in Video</title>
+    <link>https://arxiv.org/abs/2612.22770</link>
+    <guid isPermaLink="false">2612.22770</guid>
+    <pubDate>Mon, 14 Dec 2026 17:41:59 GMT</pubDate>
+    <description>Ordered multimodal event retrieval asks for one video and one keyframe per event of a query, in the order in which the events are described, where each event may be characterized by visual content, on-screen text or speech. Existing temporal alignment methods score events by visual similarity only, so an event defined by a caption or a spoken phrase cannot be represented, and they align per-event candidates, so one weakly retrieved event can discard the correct video. We propose TEMPO-P, which b...</description>
+  </item>
+  <item>
+    <title>Adaptive Multimodal Video Retrieval under Resource Constraints for Known-Item Search</title>
+    <link>https://arxiv.org/abs/2612.22728</link>
+    <guid isPermaLink="false">2612.22728</guid>
+    <pubDate>Mon, 14 Dec 2026 17:20:47 GMT</pubDate>
+    <description>Interactive known-item search seeks an exact video moment under time and hardware constraints. Visual retrieval alone can miss text, speech, and actions, while additional models increase memory use and latency. We present two retrieval strategies over shared visual, caption, OCR, and ASR indexes. Hardware Adaptive Multimodal Retrieval (HAMR) supports CPU and GPU configurations with optional vision-language reranking. LLM Managed Sparse Dense Retrieval (LMSDR) uses a hosted language model to rewr...</description>
+  </item>
+  <item>
+    <title>CRAFT: Correcting Credit Misattribution through Structure-Guided Reallocation for Feature Selection in Recommender Systems</title>
+    <link>https://arxiv.org/abs/2612.20940</link>
+    <guid isPermaLink="false">2612.20940</guid>
+    <pubDate>Sun, 13 Dec 2026 16:32:43 GMT</pubDate>
+    <description>Feature selection is a critical step for optimizing large-scale deep recommendation systems. Most existing methods follow a score-only paradigm that assigns an independent scalar importance score to each feature field. However, such methods are prone to an early-score lock-in phenomenon: features favored during early optimization become entrenched through representation co-adaptation, preventing informative but initially underestimated features from recovering their utility. Furthermore, they fa...</description>
+  </item>
+  <item>
+    <title>From Structural Distances to Metric Learning: A Conceptual Review of Architectural Floor Plan Retrieval Methods</title>
+    <link>https://arxiv.org/abs/2612.22387</link>
+    <guid isPermaLink="false">2612.22387</guid>
+    <pubDate>Mon, 14 Dec 2026 14:49:31 GMT</pubDate>
+    <description>Floor plan similarity supports an important architectural task: finding relevant precedents that can inform emerging, AI-assisted workflows for design, comparison, and adaptation. Yet architectural similarity is difficult to define computationally, because plans may resemble one another in shape, spatial organization, function, or other design qualities. This paper reviews recent approaches to floor plan retrieval and examines how these different notions of similarity are represented, learned, a...</description>
+  </item>
+  <item>
+    <title>Unsupervised Copy-Transform Rule Mining for the Voynich Manuscript: Quantitative Comparison with Natural-Language Baselines</title>
+    <link>https://arxiv.org/abs/2612.21159</link>
+    <guid isPermaLink="false">2612.21159</guid>
+    <pubDate>Sun, 13 Dec 2026 21:12:04 GMT</pubDate>
+    <description>We introduce an unsupervised method for mining copy-transform rules in the Voynich manuscript. It scores exact and edited copies of nearby words against a character Markov background. Three synthetic controls yielded 95.6-99.0% frequency-weighted rule recall. In a 20-corpus study, unrestricted bigram fits to the EVA and v101 transcriptions retained 84 and 69 rules, including exact copying. The rules reproduced medial filler edits and prefix changes. Families described by Timm, Stolfi and others ...</description>
+  </item>
+  <item>
+    <title>FlourishFinder: Expert-Guided Similarity Search for Medieval Pen Flourishing</title>
+    <link>https://arxiv.org/abs/2612.23094</link>
+    <guid isPermaLink="false">2612.23094</guid>
+    <pubDate>Mon, 14 Dec 2026 08:47:09 GMT</pubDate>
+    <description>The manual analysis of pen flourishing in medieval manuscripts is a time-intensive task that becomes increasingly difficult to sustain as digitization efforts expand the volume of accessible historical material. We present FlourishFinder, a web application that supports domain experts in similarity-based retrieval of pen flourish motifs through metric learning and human-in-the-loop feedback. The system segments manuscript page scans into patches, embeds them using a Siamese Neural Network, and r...</description>
+  </item>
+  <item>
+    <title>Latent Readouts for LLM-Based Recommendation</title>
+    <link>https://arxiv.org/abs/2612.21451</link>
+    <guid isPermaLink="false">2612.21451</guid>
+    <pubDate>Mon, 14 Dec 2026 04:07:41 GMT</pubDate>
+    <description>Language-model recommenders form latent states by feeding back hidden states or generating preliminary recommendations. Can the title decoder form these states as it reads the interaction history? ReadRec appends learned readouts to the history prompt. Causal attention lets each readout gather evidence from the history. Next-title prediction trains the readouts and decoder jointly. We derive how the readouts depend on historical tokens and how title supervision updates their queries. On three pr...</description>
+  </item>
+  <item>
+    <title>Audio Event Retrieval using Latent Sparse Terms</title>
+    <link>https://arxiv.org/abs/2612.20996</link>
+    <guid isPermaLink="false">2612.20996</guid>
+    <pubDate>Sun, 13 Dec 2026 17:40:54 GMT</pubDate>
+    <description>Text-to-audio event retrieval matches natural-language queries against audio recordings. Current systems rely on dense embeddings, which standard inverted-index search cannot serve. We introduce Retrieval Over Audio using latent Sparse Terms, a post-hoc method that extracts a shared sparse vocabulary from a frozen audio-text encoder. We train a top-k sparse autoencoder (SAE) on the encoder&apos;s embeddings and read each active feature as a latent term for BM25 retrieval. Despite training only on tex...</description>
+  </item>
+  <item>
+    <title>Degradis: A Severity-Controlled Corruption-Robustness Benchmark for Visual Document Retrieval</title>
+    <link>https://arxiv.org/abs/2612.20428</link>
+    <guid isPermaLink="false">2612.20428</guid>
+    <pubDate>Sun, 13 Dec 2026 05:03:48 GMT</pubDate>
+    <description>Visual document retrievers rival OCR pipelines on clean benchmarks, but real documents may arrive as noisy scans, screenshots and photos. Clean benchmarks cannot show which damage a retriever survives. Degradis is, to our knowledge, the first OCR-calibrated benchmark for visual document retrieval, applying 12 corruption types at four severities on the same 13,551 pages: ten ViDoRe V1 subsets, two harder financial subsets (5,222 pages) and 1,600 generated look-alike pages. An independent OCR engi...</description>
+  </item>
   <item>
     <title>Retrieve, Read, or Reason? Dynamic Action Trajectory Optimization for Multimodal Document Understanding</title>
     <link>https://arxiv.org/abs/2612.21852</link>
@@ -26,7 +271,7 @@
     <link>https://arxiv.org/abs/2612.22527</link>
     <guid isPermaLink="false">2612.22527</guid>
     <pubDate>Mon, 14 Dec 2026 15:42:08 GMT</pubDate>
-    <description>Search relevance in large e-commerce marketplaces is difficult to optimize using engagement signals alone: clicks and purchases are sparse, delayed, and biased toward popular or highly exposed items, while semantic relevance is often subjective and multimodal. We present an end-to-end, production-deployed system for improving search relevance in Etsy&apos;s two-sided marketplace using human-aligned multimodal large language models (LLMs). We first align an LLM annotator to expert relevance judgments ...</description>
+    <description>Search relevance in large e-commerce marketplaces is difficult to optimize using engagement signals alone: clicks and purchases are sparse, delayed, and biased toward popular or highly exposed items, while semantic relevance is often subjective and multimodal. We present an end-to-end, production-deployed system for improving search relevance in Etsy&amp;apos;s two-sided marketplace using human-aligned multimodal large language models (LLMs). We first align an LLM annotator to expert relevance judgments ...</description>
   </item>
   <item>
     <title>When Does Structure Earn Its Cost? Graph Paths, Model-Guided Flat Search and the Judge in Multi-Hop Fact-Checking</title>
@@ -54,7 +299,7 @@
     <link>https://arxiv.org/abs/2612.21129</link>
     <guid isPermaLink="false">2612.21129</guid>
     <pubDate>Sun, 13 Dec 2026 20:17:53 GMT</pubDate>
-    <description>AI agents are increasingly deployed for operations in scientific computing facilities, but how accurate they are, and which design choices matter, is rarely measured. We evaluate agents built with Archi, an open-source framework for operational AI agents in scientific computing, across three deployments. Two serve the CMS experiment at CERN, CMS Computing Operations and the CMS Remote Analysis Builder (CRAB), and one serves MIT&apos;s SubMIT Analysis Facility. In each deployment, we consolidate inter...</description>
+    <description>AI agents are increasingly deployed for operations in scientific computing facilities, but how accurate they are, and which design choices matter, is rarely measured. We evaluate agents built with Archi, an open-source framework for operational AI agents in scientific computing, across three deployments. Two serve the CMS experiment at CERN, CMS Computing Operations and the CMS Remote Analysis Builder (CRAB), and one serves MIT&amp;apos;s SubMIT Analysis Facility. In each deployment, we consolidate inter...</description>
   </item>
   <item>
     <title>Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions</title>
@@ -68,7 +313,7 @@
     <link>https://arxiv.org/abs/2612.20772</link>
     <guid isPermaLink="false">2612.20772</guid>
     <pubDate>Sun, 13 Dec 2026 13:45:13 GMT</pubDate>
-    <description>Per-label class weights are a common remedy for imbalance in one-vs-rest top-$K$ rankers; the textbook inverse reads a weight as a shift of $\ln w_j$ in each label&apos;s log-odds. In a boosted ranker the weight comes with a configuration: start, leaf-step cap and tree count. The start is the initial score: each label&apos;s prior log-odds by default, or the weighted prior, which adds $\ln w_j$. A self-registered audit compared each weighted ranker, from both starts, with an unweighted twin tuned and cali...</description>
+    <description>Per-label class weights are a common remedy for imbalance in one-vs-rest top-$K$ rankers; the textbook inverse reads a weight as a shift of $\ln w_j$ in each label&amp;apos;s log-odds. In a boosted ranker the weight comes with a configuration: start, leaf-step cap and tree count. The start is the initial score: each label&amp;apos;s prior log-odds by default, or the weighted prior, which adds $\ln w_j$. A self-registered audit compared each weighted ranker, from both starts, with an unweighted twin tuned and cali...</description>
   </item>
   <item>
     <title>Keep Defeating Defaults? An Update to a Worrying Analysis of Reproducibility and Progress in Recommender Systems</title>
@@ -96,7 +341,7 @@
     <link>https://arxiv.org/abs/2612.20318</link>
     <guid isPermaLink="false">2612.20318</guid>
     <pubDate>Sun, 13 Dec 2026 00:03:06 GMT</pubDate>
-    <description>AI visibility tools report how often ChatGPT, Claude or Gemini names a brand when buyers ask about its category, usually as a score that moves from week to week. Our earlier study, GEO at Scale (arXiv:2606.20065), measured 102,025 such answers from five AI engines and found global brands named in 73% of unbranded answers and niche brands in 11%. Here we ask how much of a visibility score is real. We tested Ranqo&apos;s own tracker on Claude in an experiment whose analysis was fixed before any answer ...</description>
+    <description>AI visibility tools report how often ChatGPT, Claude or Gemini names a brand when buyers ask about its category, usually as a score that moves from week to week. Our earlier study, GEO at Scale (arXiv:2606.20065), measured 102,025 such answers from five AI engines and found global brands named in 73% of unbranded answers and niche brands in 11%. Here we ask how much of a visibility score is real. We tested Ranqo&amp;apos;s own tracker on Claude in an experiment whose analysis was fixed before any answer ...</description>
   </item>
   <item>
     <title>Let the Request Read the Memory: Affordable Joint Computation for Implicit Memory Retrieval</title>
@@ -117,7 +362,7 @@
     <link>https://arxiv.org/abs/2612.20045</link>
     <guid isPermaLink="false">2612.20045</guid>
     <pubDate>Sat, 12 Dec 2026 15:28:38 GMT</pubDate>
-    <description>Dense retrievers increasingly search formal text written by language models, while people search in their own casual words. Asked whether to keep a Parmesan rind, a person answers &quot;Save it!&quot; and an LLM-written index &quot;It is recommended to save it&quot;: the same answer in two registers. We measure what this register mismatch does to retrieval. We rewrite four collections (SciFact, NFCorpus, FiQA, LoTTE) into an expository and a personal register with content held fixed, and retrieve with eleven embedd...</description>
+    <description>Dense retrievers increasingly search formal text written by language models, while people search in their own casual words. Asked whether to keep a Parmesan rind, a person answers &amp;quot;Save it!&amp;quot; and an LLM-written index &amp;quot;It is recommended to save it&amp;quot;: the same answer in two registers. We measure what this register mismatch does to retrieval. We rewrite four collections (SciFact, NFCorpus, FiQA, LoTTE) into an expository and a personal register with content held fixed, and retrieve with eleven embedd...</description>
   </item>
   <item>
     <title>HAB: Benchmarking Hardware-Grounded Arduino Code Generation from Natural Language</title>
@@ -153,7 +398,7 @@ Our main theorem shows that, for a range of RL algorithms including GRPO, superv
     <link>https://arxiv.org/abs/2612.19826</link>
     <guid isPermaLink="false">2612.19826</guid>
     <pubDate>Sat, 12 Dec 2026 10:16:47 GMT</pubDate>
-    <description>High-stakes applications demand retrieving textual evidence for specific relational facts rather than broad topical similarity. However, standard retrieval benchmarks focus on general semantic relevance, masking dense models&apos; inability to filter out superficially similar distractors. To address this gap, we introduce RELEVER, a benchmark formalizing RELation EVidence Retrieval at scale. Instead of relying on broad semantic matching, systems must identify passages that explicitly assert a targete...</description>
+    <description>High-stakes applications demand retrieving textual evidence for specific relational facts rather than broad topical similarity. However, standard retrieval benchmarks focus on general semantic relevance, masking dense models&amp;apos; inability to filter out superficially similar distractors. To address this gap, we introduce RELEVER, a benchmark formalizing RELation EVidence Retrieval at scale. Instead of relying on broad semantic matching, systems must identify passages that explicitly assert a targete...</description>
   </item>
   <item>
     <title>Near-Miss Context Contamination and Language-Asymmetric Evidence Arbitration in LLMs</title>
@@ -167,7 +412,7 @@ Our main theorem shows that, for a range of RL algorithms including GRPO, superv
     <link>https://arxiv.org/abs/2612.19766</link>
     <guid isPermaLink="false">2612.19766</guid>
     <pubDate>Sat, 12 Dec 2026 08:49:38 GMT</pubDate>
-    <description>A user&apos;s history supports different next items through different combinations of observations. A single scoring vector ties every candidate to the same preference summary. We introduce FacetRec, which carries complementary preference facets from historical evidence to candidate ranking. Queries anchored in the latest contextual state and history mean allocate evidence competitively within the final encoder layer. Log-sum-exp composition lets each candidate draw support from the facets that match...</description>
+    <description>A user&amp;apos;s history supports different next items through different combinations of observations. A single scoring vector ties every candidate to the same preference summary. We introduce FacetRec, which carries complementary preference facets from historical evidence to candidate ranking. Queries anchored in the latest contextual state and history mean allocate evidence competitively within the final encoder layer. Log-sum-exp composition lets each candidate draw support from the facets that match...</description>
   </item>
   <item>
     <title>Do Neural Retrievers Struggle with Morphological Mismatch in Indonesian?</title>
@@ -216,7 +461,7 @@ Our main theorem shows that, for a range of RL algorithms including GRPO, superv
     <link>https://arxiv.org/abs/2612.17611</link>
     <guid isPermaLink="false">2612.17611</guid>
     <pubDate>Thu, 10 Dec 2026 20:00:08 GMT</pubDate>
-    <description>A user who buys a camp stove often buys a pot next, yet a typical generative recommender trained on such purchases can still recommend other stoves. The recommender fails because the semantic ID (SID) it generates for each item is fixed from that item&amp;apos;s content before training, so items that could substitute for each other share an SID prefix. To change which items share a prefix, interaction sequences must shape the SID of the generated item, and even then a shared prefix is symmetric and canno...</description>
+    <description>A user who buys a camp stove often buys a pot next, yet a typical generative recommender trained on such purchases can still recommend other stoves. The recommender fails because the semantic ID (SID) it generates for each item is fixed from that item&amp;amp;apos;s content before training, so items that could substitute for each other share an SID prefix. To change which items share a prefix, interaction sequences must shape the SID of the generated item, and even then a shared prefix is symmetric and canno...</description>
   </item>
   <item>
     <title>CEMA: Cross-Entity Multimodal Alignment for Local-Life Note Retrieval at AMAP</title>
@@ -237,7 +482,7 @@ Our main theorem shows that, for a range of RL algorithms including GRPO, superv
     <link>https://arxiv.org/abs/2612.17676</link>
     <guid isPermaLink="false">2612.17676</guid>
     <pubDate>Thu, 10 Dec 2026 21:09:32 GMT</pubDate>
-    <description>Gain-shape quantizers compress an embedding into a discrete code for its direction and a scalar gain for its magnitude. Existing methods fix the gain in advance, with arguments about the reconstruction: the projection gain minimizes the mean-squared reconstruction error, the stored norm preserves the vector&amp;apos;s length, and the unbiased gain of DRIVE and RaBitQ removes the bias of inner-product estimates. None of these criteria targets recall, the quantity that matters in retrieval. We show that th...</description>
+    <description>Gain-shape quantizers compress an embedding into a discrete code for its direction and a scalar gain for its magnitude. Existing methods fix the gain in advance, with arguments about the reconstruction: the projection gain minimizes the mean-squared reconstruction error, the stored norm preserves the vector&amp;amp;apos;s length, and the unbiased gain of DRIVE and RaBitQ removes the bias of inner-product estimates. None of these criteria targets recall, the quantity that matters in retrieval. We show that th...</description>
   </item>
   <item>
     <title>FedHyperM: Modality-Sensitive Federated Hypergraph Learning for Heterogeneous Multimodal Edge Intelligence</title>
@@ -251,7 +496,7 @@ Our main theorem shows that, for a range of RL algorithms including GRPO, superv
     <link>https://arxiv.org/abs/2612.17787</link>
     <guid isPermaLink="false">2612.17787</guid>
     <pubDate>Thu, 10 Dec 2026 23:58:15 GMT</pubDate>
-    <description>We investigate whether affective annotations of 18th-century opera aria texts can be predicted from symbolic musical features beyond chance-level. Leveraging the Metastasian repertoire, in which single libretti were set by dozens of composers, we analyse 1,668 distinct musical settings across 85 aria texts. Evaluating 19 conditions, we contrast human expert annotations against zero-shot LLM labelling (Gemma 3, Phi-4) over three label space types: human-defined, historically motivated (Descartes&amp;apos;...</description>
+    <description>We investigate whether affective annotations of 18th-century opera aria texts can be predicted from symbolic musical features beyond chance-level. Leveraging the Metastasian repertoire, in which single libretti were set by dozens of composers, we analyse 1,668 distinct musical settings across 85 aria texts. Evaluating 19 conditions, we contrast human expert annotations against zero-shot LLM labelling (Gemma 3, Phi-4) over three label space types: human-defined, historically motivated (Descartes&amp;amp;apos;...</description>
   </item>
   <item>
     <title>Lost in the Expansion: Anchor-Guided Tuning for Expansion-Robust LLM Reranking</title>
@@ -286,7 +531,7 @@ Our main theorem shows that, for a range of RL algorithms including GRPO, superv
     <link>https://arxiv.org/abs/2612.18091</link>
     <guid isPermaLink="false">2612.18091</guid>
     <pubDate>Fri, 11 Dec 2026 07:27:58 GMT</pubDate>
-    <description>Programming Knowledge Tracing (PKT) aims to predict students&amp;apos; performance for given programming questions based on their historical code submission trajectories. Recently, PKT studies have incorporated Large Language Models (LLMs) for extracting code&amp;apos;s semantic information and understanding students&amp;apos; behavioral patterns. However, these methods often overlook the explicit refinement in iterative submissions and fail to effectively fuse implicit collaborative behavioral signals learned by ID embed...</description>
+    <description>Programming Knowledge Tracing (PKT) aims to predict students&amp;amp;apos; performance for given programming questions based on their historical code submission trajectories. Recently, PKT studies have incorporated Large Language Models (LLMs) for extracting code&amp;amp;apos;s semantic information and understanding students&amp;amp;apos; behavioral patterns. However, these methods often overlook the explicit refinement in iterative submissions and fail to effectively fuse implicit collaborative behavioral signals learned by ID embed...</description>
   </item>
   <item>
     <title>Gleaner: A Searchable Catalogue of What a Large AI-Written Proof Leaves Behind</title>
@@ -349,7 +594,7 @@ Our main theorem shows that, for a range of RL algorithms including GRPO, superv
     <link>https://arxiv.org/abs/2612.16984</link>
     <guid isPermaLink="false">2612.16984</guid>
     <pubDate>Thu, 10 Dec 2026 15:59:56 GMT</pubDate>
-    <description>Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents&amp;amp;apos; capabilities in search engine development and optimization. Search-Engine Bench comprises 47 realistic tasks spanning the modern search stack, including building and optimizing search pipelines, training backbone models, and developing retrieval-augmented generation sys...</description>
+    <description>Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents&amp;amp;amp;apos; capabilities in search engine development and optimization. Search-Engine Bench comprises 47 realistic tasks spanning the modern search stack, including building and optimizing search pipelines, training backbone models, and developing retrieval-augmented generation sys...</description>
   </item>
   <item>
     <title>One Model, Two Query Worlds: Unifying Keyword and Natural-Language Query Understanding at NetEase Cloud Music</title>
@@ -463,251 +708,6 @@ We introduce RoLGaL (Robust Learning with Guardrail-Guided Labeling), a framewor
     <guid isPermaLink="false">2612.15364</guid>
     <pubDate>Wed, 09 Dec 2026 17:44:29 GMT</pubDate>
     <description>Large Language Models (LLMs) Retrieval-Augmented Generation (RAG) grounds LLMs in domain-specific knowledge bases, but introduces severe security vulnerabilities along the document supply chain. Existing security studies often evaluate isolated attack techniques, rely on rigid binary metrics, or assume unrealistic privileges such as access to model weights or pipeline code. To address these limitations, we present DP-RAG (Dual-database Poisoned RAG), a reproducible framework that maintains paral...</description>
-  </item>
-  <item>
-    <title>Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice</title>
-    <link>https://arxiv.org/abs/2612.15137</link>
-    <guid isPermaLink="false">2612.15137</guid>
-    <pubDate>Wed, 09 Dec 2026 15:21:39 GMT</pubDate>
-    <description>We introduce Atlas-Patent, a high-fidelity agentic search system that we developed and deployed to support complex, constraint-driven searches in patent practice. Here, fidelity goes beyond conventional retrieval precision: it refers to faithful adherence to user-specified constraints, judgments grounded in the original source text, and verifiable supporting evidence. In this report, we trace the development journey from a 12-week patent attorney study to domain-specific technical tailoring, con...</description>
-  </item>
-  <item>
-    <title>Geometric Signatures of Compounding Error in Sequential Recommendation</title>
-    <link>https://arxiv.org/abs/2612.14596</link>
-    <guid isPermaLink="false">2612.14596</guid>
-    <pubDate>Wed, 09 Dec 2026 08:54:51 GMT</pubDate>
-    <description>When sequential recommenders feed their predictions back into the input history, an initial ranking error can affect subsequent recommendations. We study how this error propagation changes the geometry of the model&amp;amp;amp;apos;s hidden states. By replacing items in observed user sequences with counterfactual alternatives, we compare continuations that return to the observed sequence with those generated autoregressively. Across three Amazon Reviews categories, autoregressive continuations remain separated f...</description>
-  </item>
-  <item>
-    <title>ALEX: Adaptive Legal RAG via Complexity-Aware Routing and Coherence-Driven Evidence Optimization</title>
-    <link>https://arxiv.org/abs/2612.14550</link>
-    <guid isPermaLink="false">2612.14550</guid>
-    <pubDate>Wed, 09 Dec 2026 08:20:02 GMT</pubDate>
-    <description>Legal retrieval-augmented generation (RAG) has become an effective paradigm for answering domain-grounded legal questions. However, existing legal RAG systems remain limited in two aspects: (i) reasoning follows a query-agnostic workflow, which results in mismatched reasoning depth and degrades the accuracy--efficiency trade-off; and (ii) retrieval selects top-k passages by query--passage relevance without enforcing set-level coherence, so incoherent evidence can overwhelm and mislead downstream...</description>
-  </item>
-  <item>
-    <title>Evaluating Vector Search at Fixed Retrieval Quality: A Cross-Architecture CPU Benchmark of ANN Libraries</title>
-    <link>https://arxiv.org/abs/2612.14076</link>
-    <guid isPermaLink="false">2612.14076</guid>
-    <pubDate>Tue, 08 Dec 2026 23:10:27 GMT</pubDate>
-    <description>Approximate nearest-neighbour indexes are usually compared at a recall target, although applications see the retrieval quality of the final ranking; on code search, recall misjudged that quality in both directions (exploratory). We therefore hold each system to its fastest configuration that keeps 99% of exact-search MRR@10 or nDCG@10 on development queries by a bootstrap lower bound, frozen before any held-out query runs; this selects configurations and guarantees nothing for new queries. Our s...</description>
-  </item>
-  <item>
-    <title>BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection</title>
-    <link>https://arxiv.org/abs/2612.14246</link>
-    <guid isPermaLink="false">2612.14246</guid>
-    <pubDate>Wed, 09 Dec 2026 03:25:25 GMT</pubDate>
-    <description>Graph Retrieval-Augmented Generation (GraphRAG) can expose source text that was not itself ranked for query relevance. Prior attacks on conventional RAG target passage retrieval or answer generation, while attacks on GraphRAG typically target graph knowledge or reasoning. By formalizing GraphRAG retrieval as query-to-graph mapping, graph propagation, and graph-to-text projection, we identify a structural prompt-delivery vulnerability: the graph object that earns retrieval relevance need not be t...</description>
-  </item>
-  <item>
-    <title>Learning-Free Attribute Hypergraphs for Relational Retrieval</title>
-    <link>https://arxiv.org/abs/2612.15128</link>
-    <guid isPermaLink="false">2612.15128</guid>
-    <pubDate>Wed, 09 Dec 2026 15:13:14 GMT</pubDate>
-    <description>Graph neural networks (GNNs) are the default for relational retrieval, such as prior-art search and recommendation, but they need labeled training data and retraining whenever the data change. We study a learning-free alternative. Items are vertices of a hypergraph whose hyperedges are shared attribute values or interactions -- terms, classification codes, applicants, past citations, readers, tags, or visitors -- and candidates are ranked by simple scoring functions on this hypergraph: a weighte...</description>
-  </item>
-  <item>
-    <title>Mapping Retailer Assortments onto Aid Categories: Multilingual Product Categorisation on the CPU for Cash and Voucher Assistance</title>
-    <link>https://arxiv.org/abs/2612.14018</link>
-    <guid isPermaLink="false">2612.14018</guid>
-    <pubDate>Tue, 08 Dec 2026 21:54:27 GMT</pubDate>
-    <description>Restricted cash and voucher assistance delivered through retailers requires every item of each retailer&amp;amp;amp;apos;s assortment to be mapped onto the programme&amp;amp;amp;apos;s goods categories, repeatedly, at tens of thousands of items per retailer. Titles are multilingual and noisy, category lists differ between programmes, no labelled data exist in the target lists, and deployment is limited to CPU servers. We present catsort, a 118-million-parameter multilingual bi-encoder that scores titles against centred prototype...</description>
-  </item>
-  <item>
-    <title>Improving the Improver: Does Recursive Harness Improvement Emerge in Web Search Agents?</title>
-    <link>https://arxiv.org/abs/2612.14010</link>
-    <guid isPermaLink="false">2612.14010</guid>
-    <pubDate>Tue, 08 Dec 2026 21:45:27 GMT</pubDate>
-    <description>Recent advances in automatic harness optimization have enabled agents to improve not only their task-solving harnesses but also the mechanisms that improve them. However, whether autonomous evolution can achieve Recursive Harness Improvement (RHI), where each generation becomes a better harness improver than its predecessor, remains unclear. We investigate this question in web search agents. We develop an autonomous creator-executor co-evolution framework in which both roles share a fixed base m...</description>
-  </item>
-  <item>
-    <title>SpreadRAG: Evidence Spread as a Difficulty Axis for Multi-Evidence Retrieval</title>
-    <link>https://arxiv.org/abs/2612.14861</link>
-    <guid isPermaLink="false">2612.14861</guid>
-    <pubDate>Wed, 09 Dec 2026 12:07:57 GMT</pubDate>
-    <description>Multi-hop retrieval-augmented generation requires retrieving complementary passages within a limited top-K budget. A single-vector dense retriever ranks all passages from one query direction, even when the required evidence lies far apart in embedding space. We quantify this dispersion using evidence spread, the minimum angular radius of a spherical cap enclosing the gold-passage embeddings for a given encoder. Across existing multi-hop benchmarks and dense retrievers, Recall@K generally decline...</description>
-  </item>
-  <item>
-    <title>GRIPS: Evidence-grounded RAG for Sustainable Public Procurement</title>
-    <link>https://arxiv.org/abs/2612.14742</link>
-    <guid isPermaLink="false">2612.14742</guid>
-    <pubDate>Wed, 09 Dec 2026 10:33:34 GMT</pubDate>
-    <description>Sustainable public procurement requires evidence-based sustainability criteria, yet drafting them remains manual, time-consuming, and difficult to standardize across groups of goods and services. We present GRIPS (Grounded Retrieval In Procurement Sustainability), an accessible retrieval-augmented generation framework that assists procurement experts in drafting criteria grounded in authoritative documents. GRIPS integrates hierarchical document ingestion, hybrid retrieval, cross-encoder re-rank...</description>
-  </item>
-  <item>
-    <title>Do Re-ranking Weights Selected on Interaction Logs Respect an Accuracy Budget? Evidence from KuaiRec</title>
-    <link>https://arxiv.org/abs/2612.13864</link>
-    <guid isPermaLink="false">2612.13864</guid>
-    <pubDate>Tue, 08 Dec 2026 19:03:49 GMT</pubDate>
-    <description>Teams often tune the weight $\lambda$ of a diversity or calibration re-ranker on offline logs within a small accuracy budget. We check whether such choices keep the budget on KuaiRec&amp;amp;amp;apos;s nearly fully observed matrix (1,411 users $\times$ 3,327 videos). For 14 recommenders combined with MMR or calibrated re-ranking, a predefined rule picks the $\lambda$ that maximizes diversity among liked items within a 2% loss of NDCG@10, and each choice is checked on held-out users (100 random splits). Weights c...</description>
-  </item>
-  <item>
-    <title>FLEKHS: Flexible Knowledge Harvesting with Human-in-the-Loop for Clinical Applications</title>
-    <link>https://arxiv.org/abs/2612.14567</link>
-    <guid isPermaLink="false">2612.14567</guid>
-    <pubDate>Wed, 09 Dec 2026 08:36:09 GMT</pubDate>
-    <description>We present FLEKHS, which harvests a knowledge base for clinical trial applications inside a MongoDB database without a large language model. Sensitive data never leave the server, and humans keep oversight, as clinical settings require. From collections that are flat, partly nested or fully nested, FLEKHS infers containment and associative relationships through heuristics and semantic similarity, and stores them as a pseudo-graph with an inference state that records every proposal and every huma...</description>
-  </item>
-  <item>
-    <title>Auditing Title-Style Exposure Shifts in LLM Recommenders with Item Title Generation</title>
-    <link>https://arxiv.org/abs/2612.14249</link>
-    <guid isPermaLink="false">2612.14249</guid>
-    <pubDate>Wed, 09 Dec 2026 03:27:49 GMT</pubDate>
-    <description>Title-generating LLM recommenders use item titles as textual identifiers, raising the question of whether title style is associated with item exposure. In this paper, we study title-style exposure shifts, the systematic amplification or suppression of title-style groups relative to user-history and item-pool reference distributions. We develop an empirical audit that (1) constructs title-style groups based on part-of-speech patterns, syntactic structures, and learned style embeddings; (2) measur...</description>
-  </item>
-  <item>
-    <title>Objective vs. Subjective Content Understanding: Quantifying the Gap Between World Knowledge in Foundation Models And User Behavior For Short-Video Engagement Forecast</title>
-    <link>https://arxiv.org/abs/2612.14174</link>
-    <guid isPermaLink="false">2612.14174</guid>
-    <pubDate>Wed, 09 Dec 2026 02:01:35 GMT</pubDate>
-    <description>Foundation models encode objective, largely static world knowledge, formalized in language and, increasingly, in pixels and other modalities. But how well do they capture the knowledge embedded in user behavior - signals that are noisy, context-dependent, and irreducibly subjective? Much of modern recommendation implicitly assumes the two coincide: cold-start leans on multi-modal embedding similarity, and generative retrieval derives semantic IDs from frozen multi-modal encoders. We make this as...</description>
-  </item>
-  <item>
-    <title>MaxSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels for ColBERT-Style Reranking</title>
-    <link>https://arxiv.org/abs/2612.13986</link>
-    <guid isPermaLink="false">2612.13986</guid>
-    <pubDate>Tue, 08 Dec 2026 21:15:22 GMT</pubDate>
-    <description>Late-interaction (MaxSim) libraries for ColBERT-style reranking differ in normalization, clamping and padding, so a latency comparison without a correctness check compares different functions. We present LIRK-Bench (Late-Interaction Reranking Kernels), which checks each implementation against a float64 reference of its own scoring contract on rerank calls from the open-source code-search engine sweet-search and two BEIR datasets. It compares the engine&amp;amp;amp;apos;s int4 kernel, sweet-maxsim, with NumPy, Py...</description>
-  </item>
-  <item>
-    <title>A Text-Attentive GCN for Scholarly Paper Recommendation on the AMiner Citation Network</title>
-    <link>https://arxiv.org/abs/2612.13931</link>
-    <guid isPermaLink="false">2612.13931</guid>
-    <pubDate>Tue, 08 Dec 2026 20:11:22 GMT</pubDate>
-    <description>Researchers struggle to find relevant papers in a fast-growing literature. Text and relational signals are common inputs to paper recommenders, and we describe a pipeline that combines both. Papers form a graph whose edges come from shared authors and citations, and each paper carries term frequencyinverse document frequency (TF-IDF) features of its abstract together with bibliographic metadata. A graph convolutional network (GCN) encodes the graph, a text attention branch re-weights abstract te...</description>
-  </item>
-  <item>
-    <title>Async Attention</title>
-    <link>https://arxiv.org/abs/2612.13771</link>
-    <guid isPermaLink="false">2612.13771</guid>
-    <pubDate>Thu, 03 Dec 2026 18:07:31 GMT</pubDate>
-    <description>Long-context LLM decoding is slow and memory-intensive since layers wait for attention to read a growing KV cache that fills scarce GPU memory. We introduce asynchronous attention (async attention), which delays the use of attention outputs to later steps, taking attention off the critical path. During decode, async attention can run in parallel with subsequent layers, be batched across adjacent tokens to share KV-cache reads, or run as sparse attention/retrieval on CPU over an offloaded KV cach...</description>
-  </item>
-  <item>
-    <title>Better RAG with Section-Aware Chunking and Section Paths</title>
-    <link>https://arxiv.org/abs/2612.better-rag-with-section-aware-chunking-and-section-paths</link>
-    <guid isPermaLink="false">2612.better-rag-with-section-aware-chunking-and-section-paths</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <description></description>
-  </item>
-  <item>
-    <title>DoZero: Tiny Portuguese Embedding Models Trained from Scratch</title>
-    <link>https://arxiv.org/abs/2612.13444</link>
-    <guid isPermaLink="false">2612.13444</guid>
-    <pubDate>Tue, 08 Dec 2026 16:11:16 GMT</pubDate>
-    <description>We present DoZero, a family of Brazilian-Portuguese text-embedding models with 1.5M, 7.5M and 37.5M parameters, trained from random initialization. Each model is a single mixture-of-experts encoder with two output views: a mean-pooled single vector for classification, clustering and similarity, and 128-dimensional per-token vectors scored with MaxSim (late interaction) for search. Training has two stages. The first distills Qwen3-Embedding-8B into the single vector on 800k decontaminated Portugu...</description>
-  </item>
-  <item>
-    <title>GRAM-RR: Generative Rationale Alignment for Multi-Intent Retrieval and Ranking in E-commerce Search</title>
-    <link>https://arxiv.org/abs/2612.12974</link>
-    <guid isPermaLink="false">2612.12974</guid>
-    <pubDate>Tue, 08 Dec 2026 11:29:55 GMT</pubDate>
-    <description>E-commerce search commonly uses multi-stage cascades that optimize query understanding, retrieval, relevance, and ranking with stage-specific objectives, creating objective mismatches and information loss across stages. Generative retrieval offers a more unified alternative through discrete Semantic IDs, but quantizing continuous item embeddings into finite codes can discard fine-grained semantics. Retrieving candidate sets also incurs multi-step autoregressive decoding and beam expansion, while...</description>
-  </item>
-  <item>
-    <title>OPERA Technical Report</title>
-    <link>https://arxiv.org/abs/2612.12810</link>
-    <guid isPermaLink="false">2612.12810</guid>
-    <pubDate>Tue, 08 Dec 2026 09:32:33 GMT</pubDate>
-    <description>Industrial recommendation feeds serving tens of millions of daily active users interleave heterogeneous content (product videos, short dramas, live streams, and ads) on one page. Conventional cascades decouple fine ranking from cross-source blending, redundantly re-scoring retained candidates across isolated pipelines while limiting re-ranking to a few dozen items per request. We present OPERA (One-Pass Estimation for Ranking and Allocation of Heterogeneous Content), a production redesign that u...</description>
-  </item>
-  <item>
-    <title>RecScale: Stack Less, Loop More for Parameter-Efficient Scaling in Sequential Recommendation</title>
-    <link>https://arxiv.org/abs/2612.12107</link>
-    <guid isPermaLink="false">2612.12107</guid>
-    <pubDate>Mon, 07 Dec 2026 21:26:55 GMT</pubDate>
-    <description>Scaling sequential recommenders through deeper stacks increases computational depth and parameter count together, raising the question of how much independent parameterization is needed to preserve recommendation performance. We introduce RecScale, a framework that combines recursive parameter sharing with depth-specific low-rank specialization, decoupling computational depth from the number of independent encoder blocks. We instantiate RecScale on attention-based HSTU and state-space Mamba-2 en...</description>
-  </item>
-  <item>
-    <title>FUSE: From Discrete to Continuous Attribute Unlearning in Recommender Systems</title>
-    <link>https://arxiv.org/abs/2612.12929</link>
-    <guid isPermaLink="false">2612.12929</guid>
-    <pubDate>Tue, 08 Dec 2026 11:00:49 GMT</pubDate>
-    <description>Recommender systems learn user representations from historical interactions, but these representations may encode sensitive attributes and expose users to attribute inference attacks. Attribute unlearning offers a potential mitigation strategy, but existing methods mainly target discrete attributes and formulate leakage as categorical inference. Our empirical studies show that this discrete view is limited, as adversaries can infer continuous attributes from user representations. This motivates ...</description>
-  </item>
-  <item>
-    <title>When Early Offline Evaluation Rejects Better Conversion Models</title>
-    <link>https://arxiv.org/abs/2612.13650</link>
-    <guid isPermaLink="false">2612.13650</guid>
-    <pubDate>Tue, 08 Dec 2026 18:35:04 GMT</pubDate>
-    <description>Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the model with lower average logits on the pending conversions. On Criteo data with 30-day labels, a network trained with a delayed-feedback loss had the lower mature log loss in all 8 development and holdout windows, yet a comparison one day after each window rejected it every time. Inverse probability of censoring weighting and label imputation remove most of this bia...</description>
-  </item>
-  <item>
-    <title>Noesis: Enterprise Knowledge Retrieval Without Confabulation -- Conversations, Cross-Domain Synthesis, and Numerical Reasoning at Any Model Scale</title>
-    <link>https://arxiv.org/abs/2612.13449</link>
-    <guid isPermaLink="false">2612.13449</guid>
-    <pubDate>Tue, 08 Dec 2026 16:17:27 GMT</pubDate>
-    <description>We evaluate Noesis, a production deterministic-first retrieval system, on the four regimes where enterprise RAG actually runs: multi-turn conversations, cross-domain synthesis across separately maintained knowledge bases, numerical reasoning over financial documents, and grounded single-shot enterprise work. Current RAG and GraphRAG systems still produce confabulated values at rates exceeding 10% on real enterprise queries. Our headline results: (i) a 4B model on local hardware passes 125/125 on...</description>
-  </item>
-  <item>
-    <title>When the Best Items Disappear First: Availability Bias in Recommender Systems</title>
-    <link>https://arxiv.org/abs/2612.13427</link>
-    <guid isPermaLink="false">2612.13427</guid>
-    <pubDate>Tue, 08 Dec 2026 16:05:13 GMT</pubDate>
-    <description>Many digital platforms, such as crowdfunding, job, and housing marketplaces, are demand-depleted, in that the most attractive items draw the most demand and close first. Recommender systems learn by contrasting each chosen item with items sampled from the catalog (i.e., negative sampling), which treats the closed items as if they were rejected by later users. We argue that, when demand decides which items close, this practice penalizes the best items and misguides model training and selection. W...</description>
-  </item>
-  <item>
-    <title>EvoUSR: Self-Evolving Expert Teachers for Low-Resource User Simulation in Recommender Systems</title>
-    <link>https://arxiv.org/abs/2612.13269</link>
-    <guid isPermaLink="false">2612.13269</guid>
-    <pubDate>Tue, 08 Dec 2026 14:27:33 GMT</pubDate>
-    <description>Simulated users let Web platforms test recommendation changes before real users see them, but only if their choices match real choices. Because labeled choices are scarce, a small simulator trained on them alone gets little supervision. A generic LLM can label more scenarios but passes on its behavioral bias, and filtering its labels against real choices needs one real label per checked example. We introduce EvoUSR, which instead spends limited behavior feedback on reusable decision rules for a ...</description>
-  </item>
-  <item>
-    <title>Biolab at TREC 2026 RAG Track: Evidence Preparation and Generator Choice After Retrieval</title>
-    <link>https://arxiv.org/abs/2612.12984</link>
-    <guid isPermaLink="false">2612.12984</guid>
-    <pubDate>Tue, 08 Dec 2026 11:38:50 GMT</pubDate>
-    <description>TREC RAG 2026 asks for long-form answers to persona-rich narratives over whole web documents. Many pipelines prepare the retrieved evidence before generation, for example by extracting claims, but whether such preparation can make up for a weaker generator is not known. Here, with retrieval and reranking fixed, we cross two generators, GPT-5.6 Terra and Gemma 4 31B, with two inputs, the reranked documents and claims extracted from them, and compare the answers pairwise with an LLM judge. With ei...</description>
-  </item>
-  <item>
-    <title>Learning Distance between Mathematical Expressions</title>
-    <link>https://arxiv.org/abs/2612.12785</link>
-    <guid isPermaLink="false">2612.12785</guid>
-    <pubDate>Tue, 08 Dec 2026 09:15:49 GMT</pubDate>
-    <description>For a given query in LaTeX format, retrieval of similar Mathematical Expressions (MEs) involves two steps. In the first step, distances between MEs are computed while the distances are sorted and top &amp;amp;amp;amp;amp;apos;k&amp;amp;amp;amp;amp;apos; similar expressions are retrieved in the second step. To compute distances, standard string matching algorithms like Longest Common Subsequence (LCS), Levenshtein edit distance etc., have been used in the literature. In this paper, we have presented a novel approach of learning the distances usi...</description>
-  </item>
-  <item>
-    <title>Influence Is Not Support: Detect Disagreement, Verify Support in Retrieval-Gated Medical QA</title>
-    <link>https://arxiv.org/abs/2612.12552</link>
-    <guid isPermaLink="false">2612.12552</guid>
-    <pubDate>Tue, 08 Dec 2026 06:29:45 GMT</pubDate>
-    <description>Counterfactual retrieval gates admit evidence when it changes a model&amp;amp;amp;amp;amp;apos;s answer. We show that this signal measures influence, not support. We asked 500 PubMedQA questions (150 exploratory, 350 held out) with a 17-passage retrieval pool that held the question&amp;amp;amp;amp;amp;apos;s source abstract, no abstract, or the abstract of a similar study with a different conclusion. On the held-out questions, gpt-4.1&amp;amp;amp;amp;amp;apos;s answer moved on 32-33% of questions in each arm, and paired 90% intervals rule out differences larger than ab...</description>
-  </item>
-  <item>
-    <title>ChemVD: Constructing Open-world Reaction Variable Spaces via Hierarchical Contrastive Alignment</title>
-    <link>https://arxiv.org/abs/2612.12286</link>
-    <guid isPermaLink="false">2612.12286</guid>
-    <pubDate>Tue, 08 Dec 2026 01:19:11 GMT</pubDate>
-    <description>Reaction condition recommendation should construct compact, high-value variable subspaces from expanding candidate sets for more efficient experimental search. However, existing methods trained to recover historical conditions or rank predefined candidates struggle to generalize to unseen reagents under sparse comparative supervision, or to effectively model joint reaction-category-reagent dependencies. To address these limitations, we propose Chemical Variable-space Design (ChemVD), a hierarchi...</description>
-  </item>
-  <item>
-    <title>Inferring GNSS Spoofing Parameters from Estimator Residual Sequences</title>
-    <link>https://arxiv.org/abs/2612.12256</link>
-    <guid isPermaLink="false">2612.12256</guid>
-    <pubDate>Tue, 08 Dec 2026 00:43:03 GMT</pubDate>
-    <description>Estimator residuals are widely used for Global Navigation Satellite Systems spoofing detection and integrity monitoring in autonomous and connected vehicle localization, yet their capacity to support estimation of the parameters governing the underlying spoofing process remains unexplored. This paper formulates parameter recovery as an estimator-induced inverse problem using finite residual trajectories from nonlinear recursive estimators. Recoverability is examined through global trajectory dis...</description>
-  </item>
-  <item>
-    <title>Discourse Boundaries Shape Context Retrieval in Language Models</title>
-    <link>https://arxiv.org/abs/2612.12193</link>
-    <guid isPermaLink="false">2612.12193</guid>
-    <pubDate>Mon, 07 Dec 2026 23:09:45 GMT</pubDate>
-    <description>How do discourse boundaries influence which information language models retrieve from context? We study punctuation and chat-template delimiters using controlled random-token sequences and natural-language prompts. Across tasks, boundary placement strengthens induction and changes the relative influence of competing context associations. Rather surprisingly, a similar boost occurs whether a discourse boundary is before the cue or before the earlier target, amplifying backward retrieval as well a...</description>
-  </item>
-  <item>
-    <title>Async Attention</title>
-    <link>https://arxiv.org/abs/2612.async-attention</link>
-    <guid isPermaLink="false">2612.async-attention</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    <description>Long-context LLM decoding is slow and memory-intensive since layers wait for attention to read a growing KV cache that fills scarce GPU memory. We introduce asynchronous attention (async attention), which delays the use of attention outputs to later steps, taking attention off the critical path. During decode, async attention can run in parallel with subsequent layers, be batched across adjacent tokens to share KV-cache reads, or run as sparse attention/retrieval on CPU over an offloaded KV cach...</description>
-  </item>
-  <item>
-    <title>Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL</title>
-    <link>https://arxiv.org/abs/2612.11688</link>
-    <guid isPermaLink="false">2612.11688</guid>
-    <pubDate>Mon, 07 Dec 2026 18:54:03 GMT</pubDate>
-    <description>Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance when the model cannot rely on familiar table names and key values, mainly when retrieval is incomplete. On a copy of BIRD with opaque database and table names and remapped identifier keys, the model writes new queries from the same retrieved tables. Public EX overstates the copy&amp;amp;amp;amp;amp;amp;apos;...</description>
   </item>
   </channel>
 </rss>
